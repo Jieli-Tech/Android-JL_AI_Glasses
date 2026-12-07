@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="external_files" path="."/>
+    <cache-path name="cache" path="."/>
+    <!-- 外部存储不可用时 SDK 把日志写到 filesDir/logcat、崩溃栈写到 filesDir/crash，
+         日志页的打开与分享必须能授权到这些文件 -->
+    <files-path name="internal_files" path="."/>
+</paths>

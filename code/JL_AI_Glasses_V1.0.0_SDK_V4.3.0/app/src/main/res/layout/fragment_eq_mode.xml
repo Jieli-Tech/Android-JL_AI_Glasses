@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    tools:context=".ui.eq.EqModeFragment">
+
+    <include
+        android:id="@+id/viewTopBar"
+        layout="@layout/view_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/bg_color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewTopBar">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clEqMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="12dp"
+            android:background="@drawable/bg_c8_white_shape"
+            android:paddingStart="16dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="12dp"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvEqMode"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:itemCount="7"
+                tools:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                tools:listitem="@layout/item_sound_effect_mode"
+                tools:spanCount="4" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clEqParam"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="60dp"
+            android:background="@drawable/bg_c8_white_shape"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/clEqMode">
+
+            <TextView
+                android:id="@+id/tvModeName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/gray_B3000000"
+                android:textSize="@dimen/text_13sp"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="@string/eq_custom_mode" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnReset"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/bg_btn_c25_l1_white_gray_selector"
+                android:clickable="false"
+                android:enabled="false"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:paddingStart="12dp"
+                android:paddingTop="4dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="4dp"
+                android:stateListAnimator="@null"
+                android:text="@string/reset_eq_params"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/text_13sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="@+id/tvModeName"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/tvModeName" />
+
+            <TextView
+                android:id="@+id/tvMaxVale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="28dp"
+                android:textColor="@color/gray_878787"
+                android:textSize="@dimen/text_13sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvModeName"
+                tools:text="+12" />
+
+            <TextView
+                android:id="@+id/tvMedian"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray_878787"
+                android:textSize="@dimen/text_13sp"
+                app:layout_constraintBottom_toTopOf="@+id/tvMinVale"
+                app:layout_constraintEnd_toEndOf="@+id/tvMaxVale"
+                app:layout_constraintStart_toStartOf="@+id/tvMaxVale"
+                app:layout_constraintTop_toBottomOf="@+id/tvMaxVale"
+                tools:text="0" />
+
+            <TextView
+                android:id="@+id/tvMinVale"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:textColor="@color/gray_878787"
+                android:textSize="@dimen/text_13sp"
+                app:layout_constraintBottom_toBottomOf="@+id/rvEqFrequency"
+                app:layout_constraintEnd_toEndOf="@+id/tvMaxVale"
+                app:layout_constraintStart_toStartOf="@+id/tvMaxVale"
+                tools:text="-12" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvEqFrequency"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="24dp"
+                android:layout_marginTop="22dp"
+                app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toEndOf="@+id/tvMaxVale"
+                app:layout_constraintTop_toBottomOf="@+id/tvModeName"
+                app:layout_constraintVertical_bias="0.0"
+                app:spanCount="8"
+                tools:itemCount="8"
+                tools:listitem="@layout/item_eq_frequency" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

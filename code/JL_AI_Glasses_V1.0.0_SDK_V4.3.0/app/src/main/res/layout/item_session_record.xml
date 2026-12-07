@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_c8_white_shape">
+
+    <TextView
+        android:id="@+id/tvMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:textColor="@color/gray_80000000"
+        android:textSize="@dimen/text_11sp"
+        android:textStyle="bold"
+        app:drawableStartCompat="@drawable/ic_face_to_face_translation_small_orange"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="@string/face_to_face_translation" />
+
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:textColor="@color/gray_80000000"
+        android:textSize="@dimen/text_11sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/tvMode"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tvMode"
+        tools:text="2026/05/12 10:49" />
+
+    <TextView
+        android:id="@+id/tvSrc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="12dp"
+        android:ellipsize="end"
+        android:textColor="@color/text_color"
+        android:textSize="@dimen/text_14sp"
+        android:textStyle="bold"
+        android:lines="1"
+        app:layout_constraintEnd_toStartOf="@+id/ivStatus"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvMode"
+        tools:text="How was the business meeting today? Did " />
+
+    <TextView
+        android:id="@+id/tvDest"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:ellipsize="end"
+        android:textColor="@color/gray_80000000"
+        android:textSize="@dimen/text_12sp"
+        android:textStyle="bold"
+        android:lines="1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/tvSrc"
+        app:layout_constraintStart_toStartOf="@+id/tvSrc"
+        app:layout_constraintTop_toBottomOf="@+id/tvSrc"
+        tools:text="今天都商务会谈怎么样？谈妥了吗？什么价格" />
+
+
+    <ImageView
+        android:id="@+id/ivStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:src="@drawable/ic_choose_nor"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvMode"
+        tools:ignore="ContentDescription"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

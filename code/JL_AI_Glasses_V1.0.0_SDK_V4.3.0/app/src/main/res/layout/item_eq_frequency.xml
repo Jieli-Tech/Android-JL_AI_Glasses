@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/clRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+
+    <com.jieli.ai.glasses.ui.widget.VerticalSeekBar
+        android:id="@+id/vsbFrequency"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginBottom="4dp"
+        app:barBackground="@drawable/bg_c25_gray_shape"
+        app:barWidth="4dp"
+        app:layout_constraintVertical_chainStyle="packed"
+        app:layout_constraintBottom_toTopOf="@+id/tvFrequency"
+        app:layout_constraintEnd_toEndOf="@+id/tvFrequency"
+        app:layout_constraintStart_toStartOf="@+id/tvFrequency"
+        app:layout_constraintTop_toTopOf="parent"
+        app:progressDrawable="@drawable/bg_c25_blue_shape"
+        app:reverse="false"
+        app:thumb="@drawable/thumb_sb_oval_white"
+        tools:max="24"
+        tools:progress="12" />
+
+    <TextView
+        android:id="@+id/tvFrequency"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/gray_878787"
+        android:textSize="@dimen/text_13sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/vsbFrequency"
+        tools:text="35" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

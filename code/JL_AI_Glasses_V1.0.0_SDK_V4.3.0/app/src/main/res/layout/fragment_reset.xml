@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    tools:context=".ui.settings.reset.ResetFragment">
+
+    <include
+        android:id="@+id/viewTopBar"
+        layout="@layout/view_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/bg_color"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewTopBar">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnReset"
+            style="@style/CommonButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="34dp"
+            android:textSize="@dimen/text_15sp"
+            android:text="@string/start_reset"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTips"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/reset_tips"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/text_15sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvFuncSettingsRecord"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="18dp"
+            android:drawableStart="@drawable/ic_settings_yellow"
+            android:drawablePadding="10dp"
+            android:text="@string/func_settings_record"
+            android:textColor="@color/gray_99000000"
+            android:textSize="@dimen/text_14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/tvTips"
+            app:layout_constraintTop_toBottomOf="@+id/tvTips" />
+
+        <TextView
+            android:id="@+id/tvLocalUsageRecord"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:drawableStart="@drawable/ic_record_blue"
+            android:drawablePadding="10dp"
+            android:text="@string/local_usage_record"
+            android:textColor="@color/gray_99000000"
+            android:textSize="@dimen/text_14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/tvFuncSettingsRecord"
+            app:layout_constraintTop_toBottomOf="@+id/tvFuncSettingsRecord" />
+
+        <TextView
+            android:id="@+id/tvAccountLoginHistory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:drawableStart="@drawable/ic_account_green"
+            android:drawablePadding="10dp"
+            android:text="@string/account_login_record"
+            android:textColor="@color/gray_99000000"
+            android:textSize="@dimen/text_14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/tvLocalUsageRecord"
+            app:layout_constraintTop_toBottomOf="@+id/tvLocalUsageRecord" />
+
+
+        <TextView
+            android:id="@+id/tvGlassesPairingRecord"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:drawableStart="@drawable/ic_link_blue"
+            android:drawablePadding="10dp"
+            android:text="@string/device_pairing_record"
+            android:textColor="@color/gray_99000000"
+            android:textSize="@dimen/text_14sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@+id/tvAccountLoginHistory"
+            app:layout_constraintTop_toBottomOf="@+id/tvAccountLoginHistory" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

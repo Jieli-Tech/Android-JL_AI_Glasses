@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <!--!!!!  本文件内容不需要翻译成其他语言  !!!-->
+    <!--debug info-->
+    <string name="drop_packet_count">drop_count</string>
+    <string name="drop_packet_sum">drop_sum</string>
+    <string name="video_rate">v_rate</string>
+    <string name="audio_decoder">a_dec</string>
+    <string name="audio_sample_rate">a_rate</string>
+    <string name="v_codec">v-codec</string>
+    <string name="a_codec">a-codec</string>
+    <string name="vdec">vdec</string>
+    <string name="fps">fps</string>
+    <string name="v_cache">v-cache</string>
+    <string name="a_cache">a-cache</string>
+    <string name="load_cost">load-cost</string>
+    <string name="seek_cost">seek_cost</string>
+    <string name="seek_load_cost">seek_load_cost</string>
+    <string name="tcp_speed">tcp_speed</string>
+    <string name="bit_rate">bit_rate</string>
+</resources>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:background="@color/bg_color">
+
+    <TextView
+        android:id="@+id/tvDestSide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="12dp"
+        android:drawablePadding="4dp"
+        android:textColor="@color/gray_99000000"
+        android:textSize="@dimen/text_10sp"
+        android:textStyle="bold"
+        app:drawableStartCompat="@drawable/ic_glasses_smallest_gray"
+        app:layout_constraintStart_toStartOf="@+id/btnDestLanguage"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="@string/player_side" />
+
+    <TextView
+        android:id="@+id/tvSrcSide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="12dp"
+        android:drawablePadding="4dp"
+        android:textColor="@color/gray_99000000"
+        android:textSize="@dimen/text_10sp"
+        android:textStyle="bold"
+        app:drawableStartCompat="@drawable/ic_phone_small_gray"
+        app:layout_constraintStart_toStartOf="@+id/btnSrcLanguage"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="@string/receiver_side" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnDestLanguage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_c6_white_l1_blue_shape"
+        android:textColor="@color/blue_3D9AFF"
+        android:textSize="@dimen/text_15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/btnSwap"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvDestSide"
+        tools:text="@string/lang_en" />
+
+    <ImageButton
+        android:id="@+id/btnSwap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:background="@drawable/bg_c6_white_shape"
+        android:paddingStart="8dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="2dp"
+        android:src="@drawable/ic_swap_black"
+        app:layout_constraintBottom_toBottomOf="@+id/btnDestLanguage"
+        app:layout_constraintEnd_toStartOf="@+id/btnSrcLanguage"
+        app:layout_constraintStart_toEndOf="@+id/btnDestLanguage"
+        app:layout_constraintTop_toTopOf="@+id/btnDestLanguage"
+        tools:ignore="ContentDescription" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSrcLanguage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_c6_white_shape"
+        android:textColor="@color/text_color"
+        android:textSize="@dimen/text_15sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1"
+        app:layout_constraintStart_toEndOf="@+id/btnSwap"
+        app:layout_constraintTop_toTopOf="@+id/btnDestLanguage"
+        tools:text="@string/lang_zh" />
+
+    <TextView
+        android:id="@+id/tvCommonLanguages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/common_languages"
+        android:textColor="@color/gray_99000000"
+        android:textSize="@dimen/text_10sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/btnDestLanguage"
+        app:layout_constraintTop_toBottomOf="@+id/btnDestLanguage" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvCommonLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_c8_white_shape"
+        android:overScrollMode="never"
+        android:scrollbars="none"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintHeight_max="148dp"
+        app:layout_constraintTop_toBottomOf="@+id/tvCommonLanguages"
+        tools:itemCount="3"
+        tools:listitem="@layout/item_common_language" />
+
+    <TextView
+        android:id="@+id/tvAllLanguages"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/all_languages"
+        android:textColor="@color/gray_99000000"
+        android:textSize="@dimen/text_10sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/tvCommonLanguages"
+        app:layout_constraintTop_toBottomOf="@+id/rvCommonLanguage" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="26dp"
+        android:background="@drawable/bg_c8_white_shape"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toTopOf="@+id/btnConfirm"
+        app:layout_constraintTop_toBottomOf="@+id/tvAllLanguages"
+        tools:listitem="@layout/item_language_row" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAlphabetIndex"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-10dp"
+        app:layout_constraintTop_toBottomOf="@+id/rvCommonLanguage"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:listitem="@layout/item_language_index"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnConfirm"
+        style="@style/CommonButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="40dp"
+        android:text="@string/confirm"
+        android:textSize="@dimen/text_15sp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

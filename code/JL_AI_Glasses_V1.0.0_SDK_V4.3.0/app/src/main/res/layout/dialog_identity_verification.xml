@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#33000000"
+    android:gravity="center">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/cl_root"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_c16_white_shape"
+        android:paddingTop="33dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="@dimen/dialog_max_width">
+
+        <!-- 标题：身份验证 -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/identity_verification"
+            android:textColor="#FF242424"
+            android:textSize="@dimen/text_18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- 提示文字 -->
+        <TextView
+            android:id="@+id/tvDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/identity_verification_desc"
+            android:textColor="#FF4B4B4B"
+            android:textSize="@dimen/text_normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+        <!-- 脱敏手机号 -->
+        <TextView
+            android:id="@+id/tvMaskedPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#FF4B4B4B"
+            android:textSize="@dimen/text_normal"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvDesc"
+            tools:text="139******90" />
+
+        <!-- 短信验证码输入行 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clSmsCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvMaskedPhone">
+
+            <!--            <EditText-->
+            <!--                android:id="@+id/etCode"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:background="@null"-->
+            <!--                android:hint="@string/sms_verification_code"-->
+            <!--                android:inputType="number"-->
+            <!--                android:maxLength="6"-->
+            <!--                android:textColor="#FF242424"-->
+            <!--                android:textColorHint="#FF919191"-->
+            <!--                android:textCursorDrawable="@drawable/bg_blue_cursor"-->
+            <!--                android:textSize="@dimen/text_normal"-->
+            <!--                app:layout_constraintBottom_toBottomOf="parent"-->
+            <!--                app:layout_constraintEnd_toStartOf="@+id/tvSendCode"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toTopOf="parent" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/tvSendCode"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:paddingStart="12dp"-->
+            <!--                android:text="@string/send_sms_code"-->
+            <!--                android:textColor="#E6000000"-->
+            <!--                android:textSize="@dimen/text_normal"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/etCode"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/etCode" />-->
+            <include
+                android:id="@+id/viewInputSmsCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                layout="@layout/view_input_sms_code" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 输入框下方分割线 -->
+<!--        <View-->
+<!--            android:id="@+id/vInputDivider"-->
+<!--            android:layout_width="0dp"-->
+<!--            android:layout_height="1dp"-->
+<!--            android:layout_marginHorizontal="36dp"-->
+<!--            android:layout_marginTop="4dp"-->
+<!--            android:background="#FFF7F7F7"-->
+<!--            app:layout_constraintEnd_toEndOf="parent"-->
+<!--            app:layout_constraintStart_toStartOf="parent"-->
+<!--            app:layout_constraintTop_toBottomOf="@+id/clSmsCode" />-->
+
+        <!-- 按钮上方分割线 -->
+        <View
+            android:id="@+id/vBtnTopDivider"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:background="#FFF7F7F7"
+            app:layout_constraintTop_toBottomOf="@+id/clSmsCode" />
+
+        <!-- 按钮区域 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clButtons"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="13dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/vBtnTopDivider">
+
+            <TextView
+                android:id="@+id/tvCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/cancel"
+                android:textColor="#FF558CFF"
+                android:textSize="@dimen/text_18sp"
+                app:layout_constraintEnd_toStartOf="@+id/vBtnDivider"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/vBtnDivider"
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:background="#FFF7F7F7"
+                app:layout_constraintBottom_toBottomOf="@+id/tvCancel"
+                app:layout_constraintEnd_toStartOf="@+id/tvConfirm"
+                app:layout_constraintStart_toEndOf="@+id/tvCancel"
+                app:layout_constraintTop_toTopOf="@+id/tvCancel" />
+
+            <TextView
+                android:id="@+id/tvConfirm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/confirm"
+                android:textColor="#FF558CFF"
+                android:textSize="@dimen/text_18sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/vBtnDivider"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

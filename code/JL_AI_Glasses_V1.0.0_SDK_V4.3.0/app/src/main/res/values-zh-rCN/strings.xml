@@ -1,0 +1,676 @@
+<resources>
+    <string name="app_name">杰理AI眼镜</string>
+
+
+    <!-- Device Connection -->
+    <string name="connection_disconnected">未连接</string>
+    <string name="connection_connecting">连接中</string>
+    <string name="connection_connected">已连接</string>
+
+    <!-- TipsDialog -->
+    <string name="tips">提示</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="open_settings">打开设置</string>
+    <string name="i_know">我知道了</string>
+    <string name="not_setting">暂不设置</string>
+    <string name="go_to_setting">去设置</string>
+    <string name="should_we_continue">是否继续?</string>
+
+    <!-- Permission -->
+    <string name="tips_connect_bt_permission">搜索或者连接蓝牙设备需要用户允许访问附近的设备</string>
+    <string name="tips_scan_bt_location_permission">搜索蓝牙设备需要用户允许访问位置信息</string>
+    <string name="tips_missing_gps_service">缺少定位服务</string>
+    <string name="tips_scan_bt_gps_service">搜索蓝牙设备需要用户允许使用定位服务</string>
+    <string name="tips_ble_scan_location_hint">搜索不到设备？可尝试打开手机定位后重试</string>
+    <string name="tips_bt_is_close">蓝牙未打开</string>
+    <string name="tips_open_bt">配对设备需要用户允许使用蓝牙功能</string>
+    <string name="tips_permission_denied">应用请求(%1$s)权限失败。请用户到设置界面授予权限。</string>
+    <string name="connect_bt_permission">搜索或者连接蓝牙设备</string>
+    <string name="scan_bt_location_permission">访问位置信息</string>
+    <string name="read_write_storage_permission">读写手机存储器</string>
+    <string name="mic_permission">使用麦克风</string>
+    <string name="camera_permission">使用摄像头</string>
+    <string name="calendar_permission">使用日历</string>
+    <string name="calendar_permission_desc">AI 助手需要日历权限，才能把提醒写进手机日历并支持删除</string>
+
+    <!--ForegroundService-->
+    <string name="tips_post_notifications_permission">推送服务需要用户允许推送消息权限</string>
+    <string name="post_notifications_permission">推送消息</string>
+    <string name="tips_app_running">正在运行</string>
+
+    <!--LauncherActivity-->
+    <string name="app_slogan">智享生活焕新新视界</string>
+    <string name="tips_exit_app">再次点击将退出应用</string>
+
+    <!--AI Plan Dialog-->
+    <string name="user_experience_and_ai_plan">用户体验与AI改进计划</string>
+    <string name="user_experience_plan">用户体验计划</string>
+    <string name="user_experience_plan_desc">开启意味着分享你如何使用“%1$s”APP功能的更多相关数据，帮助杰理为你提供更好的产品服务，你可以稍后在“我的”中更改你的决定，所有的分析均遵循%2$s</string>
+    <string name="ai_plan">杰理AI改进计划</string>
+    <string name="ai_plan_desc">开启意味着分享你如何使用语言助手功能的交互录音与转写文本，帮助杰理为你提供更好的产品服务，所有的分析均遵循%1$s</string>
+    <string name="enter_app">进入应用</string>
+
+    <!--LoginFragment-->
+    <string name="welcome_user">你好，\n欢迎使用杰理AI眼镜</string>
+    <string name="login_note">未注册的手机号将自动创建账号</string>
+    <string name="hint_input_phone_number">请输入手机号码</string>
+    <string name="hint_input_password">请输入密码</string>
+    <string name="tips_password_max_length">密码最多支持%1$d位</string>
+    <string name="area_code_china">+86</string>
+    <string name="tips_agree_protocols">我已阅读并同意####与****</string>
+    <string name="tips_agree_protocol_first">请先阅读并同意用户服务协议与隐私政策</string>
+    <string name="user_agreement">用户协议</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="get_sms_code">获取验证码</string>
+    <string name="login">登录</string>
+    <string name="password_login">密码登录</string>
+    <string name="code_login">验证码登录/注册</string>
+    <string name="forget_password">忘记密码?</string>
+    <string name="wrong_password">密码错误</string>
+
+    <!--SmsCodeFragment-->
+    <string name="input_sms_code">请输入验证码</string>
+    <string name="tips_send_sms_code">我们已为您的尾号为 %1$s 的手机发送验证码</string>
+    <string name="resend_sms_code">重新发送验证码</string>
+    <string name="tips_sms_code_error">验证码错误，请重试</string>
+
+    <!--ResetPasswordFragment-->
+    <string name="reset_password">重置密码</string>
+    <string name="phone_number">手机号</string>
+    <string name="send_sms_code">发送验证码</string>
+    <string name="new_password">新密码</string>
+    <string name="hint_input_pwd_pwd">请设置6-12位字母和数字组合的新密码</string>
+    <string name="hint_input_pwd_again">再次输入新的密码</string>
+    <string name="send_code_again">重新获取</string>
+    <string name="sms_code_error">验证码错误</string>
+    <string name="tips_phone_number_empty">手机号不能为空</string>
+    <string name="tips_new_password_error">新密码输入错误</string>
+
+    <!-- Glasses -->
+    <string name="glasses">眼镜</string>
+    <string name="tips_welcome_use_glasses">欢迎使用杰理AI眼镜</string>
+    <string name="tips_use_glasses">让我们开启智能眼镜体验的路程吧</string>
+    <string name="pairing_glasses">配对眼镜</string>
+    <string name="connect_glasses">连接眼镜</string>
+
+    <string name="sound_effects_mode">音效模式</string>
+    <string name="eq_standard_mode">标准</string>
+    <string name="eq_rock_mode">摇滚</string>
+    <string name="eq_pop_mode">流行</string>
+    <string name="eq_classic_mode">古典</string>
+    <string name="eq_jazz_mode">爵士</string>
+    <string name="eq_country_mode">乡村</string>
+    <string name="eq_custom_mode">自定义</string>
+
+    <string name="reset_eq_params">重置</string>
+
+    <string name="device_volume">设备音量</string>
+
+    <string name="ai_record">AI录音</string>
+    <string name="live_recording">现场录音</string>
+    <string name="live_recording_desc">录制小型会议室、面对面场景的现场声音。开始录音时，若未在进行通话，会自动启动“现场录音”</string>
+    <string name="call_recording">通话录音</string>
+    <string name="call_recording_desc">录制系统通话和网络通话（如飞书、微信等）的声音。开始录音时，若正在进行通话，会自动启动“通话录音”。</string>
+    <string name="do_not_remind_again">不再提示</string>
+    <string name="start_recording">开始录音</string>
+    <string name="tips_ai_record_success">录音已保存至眼镜</string>
+
+    <string name="func_camera_settings">相机</string>
+    <string name="func_ai_translation">翻译交流</string>
+    <string name="func_gesture_settings">手势设置</string>
+    <string name="func_schedule_reminders">日程提醒</string>
+
+    <string name="tips_reconnect_history_timeout">设备不在附近</string>
+    <string name="tips_reconnect_history_failed">回连设备失败</string>
+
+    <!-- Pair Device Dialog -->
+    <string name="ready_to_begin">准备开始</string>
+    <string name="device_scanning">搜索设备中...</string>
+    <string name="tips_not_found_device">没有查找到设备?</string>
+    <string name="manual_pairing">手动配对</string>
+    <string name="tips_select_device">请选择要配对的眼镜</string>
+    <string name="start_pairing">开始配对</string>
+    <string name="pairing">配对中...</string>
+    <string name="pairing_successful">配对成功</string>
+    <string name="pairing_failed">配对失败</string>
+    <string name="finish">完成</string>
+    <string name="retry">重试</string>
+    <string name="start">开始</string>
+
+    <string name="ready_pairing">准备配对</string>
+    <string name="ready_step_1">请将眼镜开机并确认蓝色指示灯闪烁</string>
+    <string name="ready_step_2">若眼镜开机后蓝色指示灯未闪烁，请折叠镜脚，长按按键8秒直到眼镜蓝色指示灯闪烁。</string>
+    <string name="ready_step_3">点击下方“下一步”按钮</string>
+    <string name="next_step">蓝色指示灯已闪烁，下一步</string>
+
+    <!-- History List Dialog -->
+    <string name="my_devices">我的设备</string>
+    <string name="remove_bound">解除配对</string>
+    <string name="add_glasses">添加眼镜</string>
+    <string name="tips_remove_history">确认要解除眼镜与手机的配对吗？</string>
+    <string name="click">单击</string>
+    <string name="tips_click_to_reconnect">如果设备未连接，点击会发起回连</string>
+    <string name="long_press">长按</string>
+    <string name="long_press_to_remove_history">长按将会解除设备配对</string>
+
+    <!-- CameraSettingsFragment -->
+    <string name="video_recording_duration">视频录制时长</string>
+
+
+    <!--TranslationDialog-->
+    <string name="face_to_face_translation">面对面翻译</string>
+    <string name="face_to_face_translation_desc">一人持手机，一人佩戴眼镜，可双向翻译</string>
+    <string name="simultaneous_interpreting">同声传译</string>
+    <string name="simultaneous_interpreting_desc">将手机靠近音源，眼镜将会播放翻译后的声音</string>
+    <string name="record_audio_permission">翻译功能需要用户允许使用麦克风录音功能</string>
+    <string name="read_phone_state_permission">翻译功能需要用户允许读取手机状态功能</string>
+    <string name="tips_ignore_battery_optimizations">我们需要后台权限来确保翻译数据不被系统暂停，防止翻译功能出现异常。</string>
+    <string name="tips_ignore_battery_optimizations_denied">请到系统页面进行设置电池白名单</string>
+
+    <string name="select_language">选择语言</string>
+    <string name="translating">翻译中...</string>
+    <string name="paused">已暂停</string>
+    <string name="idle">空闲</string>
+    <string name="missing_translation_auth_msg">缺少AI授权信息</string>
+    <string name="translation_auth_msg_expired">AI授权已过期，请重新扫码获取</string>
+    <string name="common_languages">常用语种</string>
+    <string name="all_languages">全部</string>
+    <string name="player_side">播放</string>
+    <string name="receiver_side">接收</string>
+    <string name="mobile_side">手机端</string>
+    <string name="glasses_side">眼镜端</string>
+
+    <!-- Language Names -->
+    <string name="lang_ar">阿拉伯语</string>
+    <string name="lang_bg">保加利亚语</string>
+    <string name="lang_pl">波兰语</string>
+    <string name="lang_fa">波斯语</string>
+    <string name="lang_da">丹麦语</string>
+    <string name="lang_de">德语</string>
+    <string name="lang_ru">俄语</string>
+    <string name="lang_fr">法语</string>
+    <string name="lang_fi">芬兰语</string>
+    <string name="lang_ko">韩语</string>
+    <string name="lang_nl">荷兰语</string>
+    <string name="lang_la">拉丁语</string>
+    <string name="lang_ms">马来语</string>
+    <string name="lang_pt">葡萄牙语</string>
+    <string name="lang_pt_br">葡萄牙语(巴西)</string>
+    <string name="lang_ja">日语</string>
+    <string name="lang_sv">瑞典语</string>
+    <string name="lang_th">泰语</string>
+    <string name="lang_tr">土耳其语</string>
+    <string name="lang_es_mx">西班牙语</string>
+    <string name="lang_it">意大利语</string>
+    <string name="lang_en">英语</string>
+    <string name="lang_id">印尼语</string>
+    <string name="lang_vi">越南语</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_zh_hant">中文(繁体)</string>
+
+    <!--RecordTranslationFragment-->
+    <string name="exit_simultaneous_interpreting">你是否确定退出同声传译并删除翻译记录？</string>
+    <string name="recording_failed">录音失败</string>
+    <string name="translation_failed">翻译失败</string>
+
+    <!--FaceToFaceTranslationFragment-->
+    <string name="hold_to_speak">按住说话</string>
+    <string name="release_to_send_or_swipe_up_to_cancel">松开发送/上滑取消</string>
+    <string name="release_cancel">松开 取消</string>
+    <string name="exit_face_to_face_translation">你是否确定退出面对面翻译？</string>
+    <string name="language">语言</string>
+    <string name="control_glasses">控制眼镜</string>
+    <string name="stop_device_record">停止录制</string>
+    <string name="playback_failed">播放失败</string>
+
+    <!-- 同声传译 AST v2.0 -->
+    <string name="ast_auth_missing">缺少鉴权凭证: appKey 或 accessKey</string>
+    <string name="ast_connect_failed">连接失败</string>
+    <string name="ast_unknown_error">未知错误</string>
+
+    <!--Scan QR Code-->
+    <string name="scan_qr_code">扫描二维码</string>
+    <string name="add_auth_message_success">已添加AI认证信息</string>
+    <string name="scan_code_tips">请扫描正确的二维码</string>
+    <string name="camera_permission_desc">扫描二维码功能需要用户允许使用摄像头功能</string>
+    <string name="camera_permission_denied_tips">扫码功能需要使用摄像功能。请用户到系统的权限管理页面进行授权。</string>
+    <string name="select_photo_storage_permission">选择图片功能需要用户允许访问手机存储</string>
+
+
+    <!--SessionRecordFragment-->
+    <string name="pause">暂停</string>
+    <string name="playback">播放</string>
+    <string name="play_failed">播放(%1$s)失败</string>
+
+    <!--TranslationRecordFragment-->
+    <string name="deleting">正在删除</string>
+    <string name="delete_record_failed">删除记录失败</string>
+    <string name="no_translation_record">暂无翻译记录</string>
+    
+    
+    <!--ScheduleRemindersFragment-->
+    <string name="in_plan">计划中</string>
+    <string name="expired">已过期</string>
+    <string name="tips_no_schedule">暂无日程</string>
+    <string name="desc_no_schedule">佩戴眼镜试着说\n\"小杰小杰，添加下午3点健身提醒\"</string>
+    <string name="delete_schedule_failed">删除日程失败</string>
+
+    <string name="create_schedule">新建日程</string>
+    <string name="edit_schedule">修改日程</string>
+    <string name="save_schedule_failed">保存失败，请重试</string>
+    <string name="repeat_weekday">工作日</string>
+    <string name="event_name">事件名</string>
+    <string name="hint_input_event_name">请输入事件名</string>
+    <string name="schedule_settings">提醒设置</string>
+    <string name="schedule_date">时间</string>
+    <string name="schedule_repeat">重复</string>
+    <string name="repeat_none">不重复</string>
+    <string name="repeat_hourly">每小时</string>
+    <string name="repeat_daily">每天</string>
+    <string name="repeat_weekly">每周</string>
+    <string name="repeat_monthly">每月</string>
+    <string name="picker_year">年</string>
+    <string name="picker_month">月</string>
+    <string name="picker_day">日</string>
+    <string name="picker_hour">时</string>
+    <string name="picker_minute">分</string>
+    <string name="picker_second">秒</string>
+
+    <!-- Gallery-->
+    <string name="gallery">相册</string>
+    <string name="all">全部</string>
+    <string name="images">图片</string>
+    <string name="videos">视频</string>
+    <string name="all_loaded">已经到底啦~</string>
+    <string name="no_files_available">暂无文件</string>
+    <string name="take_photo_with_glasses">快使用眼镜拍摄吧</string>
+    <string name="loading">加载中…</string>
+    <string name="import_device_files">导入设备文件</string>
+    <string name="import_device_record_files">导入设备录音文件</string>
+    <string name="select_file">选择文件</string>
+    <string name="player_not_support_media">播放器不支持该文件</string>
+    <string name="no_usb_dev_detected">未检测到USB设备</string>
+    <string name="import_usb_file">导入</string>
+    <string name="transferring_files">传输中</string>
+    <string name="found_new_record_files">%d条录音可导入手机</string>
+    <string name="no_new_record_files">没有新的录音文件需要导入</string>
+    <string name="files_has_been_imported">%d个文件已传输完成</string>
+    <string name="importing_cancel_confirm">文件正在导入，中止导入并离开？</string>
+    <string name="import_aborted">已中止导入</string>
+    <string name="fail_to_transfer">文件传输失败</string>
+    <string name="record_file_too_long">%d个录音文件过长，暂不支持导入</string>
+    <string name="record_file_read_failed">%d个录音文件无法从设备读取，已跳过</string>
+    <string name="record_file_write_failed">%d个录音文件保存失败，请检查存储空间后重试</string>
+    <string name="record_file_transient_failed">%d个录音文件传输失败，请稍后重新导入</string>
+    <string name="record_import_files_title_count">待导入录音文件(%1$d/%2$d)</string>
+    <string name="record_query_failed">查询设备录音文件失败</string>
+    <string name="record_import_confirm">导入</string>
+    <string name="record_import_switch_page_tips">文件正在传输中，切换页面可能导致传输中断，是否继续？</string>
+    <string name="usb_sync_files_title_count">待同步文件(%1$d/%2$d)</string>
+    <string name="usb_sync_confirm">同步</string>
+    <string name="usb_sync_select_file">选择文件</string>
+    <string name="usb_sync_busy">文件传输中，请稍候</string>
+    <string name="usb_sync_querying">正在查找设备文件…</string>
+    <string name="usb_sync_no_new_files">没有新的文件需要同步</string>
+    <string name="usb_sync_permission_denied">USB 权限被拒绝，请允许后重试</string>
+    <string name="usb_sync_read_failed">读取设备文件失败，请重新连接 U 盘</string>
+    <string name="usb_sync_write_failed">保存文件失败，请重试</string>
+    <string name="usb_sync_no_space">存储空间不足</string>
+    <string name="mine">我的</string>
+    <string name="about">关于</string>
+    <string name="user_service_agreement">用户服务协议</string>
+    <string name="version">版本</string>
+    <string name="usb_detached">U盘已拔出</string>
+
+    <!-- Edit Tab -->
+    <string name="edit_tab_crop">裁剪</string>
+    <string name="edit_tab_filter">滤镜</string>
+    <string name="edit_tab_adjust">调节</string>
+    <string name="edit_action_save">保存</string>
+    <string name="edit_action_share">分享</string>
+    <string name="edit_action_favorite">收藏</string>
+    <string name="edit_action_delete">删除</string>
+    <string name="tips_no_file_selected">未选择文件</string>
+
+    <!--DebugSettingsFragment-->
+    <string name="debug_settings">调试设置</string>
+    <string name="save">保存</string>
+    <string name="version_info">版本信息</string>
+    <string name="app_version">应用版本</string>
+    <string name="lib_pi_home_version">杰理之家SDK版本</string>
+    <string name="logcat_info">日志信息</string>
+    <string name="logcat_save_path">日志存储位置</string>
+    <string name="question_enter_debug_mode">是否进入调试模式</string>
+    <string name="ota_settings">OTA设置</string>
+    <string name="question_test_local_ota">是否测试本地OTA功能</string>
+    <string name="configuration_updated">配置已更新</string>
+    <string name="configuration_no_change">配置未修改</string>
+    <string name="clear_cache_info">清除缓存信息</string>
+    <string name="tips_clear_cache_info_successfully">已清除缓存信息</string>
+
+    <!--LogFileFragment-->
+    <string name="log_file">打印日志</string>
+    <string name="clear_log_file">清除</string>
+    <string name="remove_file">删除</string>
+    <string name="file_not_found">文件不存在</string>
+    <string name="open_file_failed_by_other_app">没有可用的程序来打开文件</string>
+    <string name="open_file_exception">打开文件异常</string>
+    <string name="download_file_permission_tips">下载文件功能需要用户允许读写手机存储器</string>
+    <string name="download_file_successful">下载文件成功</string>
+    <string name="download_file_exception">下载文件异常</string>
+    <string name="share_log_file">分享打印日志</string>
+    <string name="share_file_exception">分享文件异常</string>
+    <string name="storage_unavailable_tips">手机存储暂不可用，请重启手机后重试</string>
+    <string name="log_storage_fallback_tips">手机外部存储不可用，日志已写入内部存储，可正常导出</string>
+
+    <!--MultiVolumeFragment-->
+    <string name="system_volume">系统音量</string>
+    <string name="call_volume">通话音量</string>
+    <string name="media_volume">媒体音量</string>
+
+    <!--DeviceSettingsFragment-->
+    <string name="glasses_settings">眼镜设置</string>
+    <string name="take_off_sleep">摘下休眠</string>
+    <string name="take_off_sleep_desc">关闭此功能，摘下眼镜后眼镜的蓝牙将不会被断开。若长期关闭此功能，设备可能会急速耗电。</string>
+    <string name="firmware_ota">眼镜系统升级</string>
+    <string name="message_notification">消息通知</string>
+    <string name="local_info">关于本机</string>
+    <string name="restore_factory_settings">恢复出厂设置</string>
+
+    <!--FirmwareOtaFragment-->
+    <string name="current_version">当前版本</string>
+    <string name="check_update">检查更新</string>
+    <string name="found_new_version">发现新版本</string>
+    <string name="new_version">最新版本</string>
+    <string name="update_file_size">更新大小</string>
+    <string name="update_content">更新内容</string>
+    <string name="update_now">立即更新</string>
+    <string name="it_is_latest_version">已经是最新版本</string>
+    <string name="state_downloading">正在下载...</string>
+    <string name="tips_upgrading">升级过程中，请保持设备和网络打开，并确保电量充足</string>
+    <string name="state_transferring">正在传输...</string>
+    <string name="state_upgrading">正在升级...</string>
+    <string name="ota_successful">升级成功</string>
+    <string name="ota_failed">升级失败</string>
+    <string name="failed_reason">错误原因</string>
+
+    <!--SelectFileDialog-->
+    <string name="file_size">文件大小</string>
+    <string name="file_path">文件路径</string>
+    <string name="select_file_tips">请选择文件</string>
+    <string name="invalid_file">无效文件</string>
+    <string name="read_storage_permission_tips">添加文件需要用户允许读取手机存储信息</string>
+
+    <!--MessageNotificationFragment-->
+    <string name="selected_apps">选择在设备端接收通知消息的应用</string>
+    <string name="app_telephone">电话</string>
+    <string name="app_we_chat">微信</string>
+    <string name="app_qq">QQ</string>
+    <string name="app_sms">短信</string>
+    <string name="app_schedule">日程提醒</string>
+
+    <string name="notification_permission_desc">消息推送功能需要用户允许使用通知功能</string>
+    <string name="notification_server_listener_desc">消息推送功能需要用户允许读取状态栏的通知</string>
+
+    <!--LocalInformationFragment-->
+    <string name="device_name">设备名称</string>
+    <string name="chip_name">芯片型号</string>
+    <string name="device_mac">设备地址</string>
+    <string name="system_version">系统版本</string>
+    <string name="storage_space">存储空间</string>
+
+    <string name="modify_device_name">更改眼镜名称</string>
+    <string name="hint_change_device_name">请输入新的眼镜名称</string>
+
+    <string name="tips_used_space">已使用</string>
+    <string name="used">已用</string>
+    <string name="remaining">剩余</string>
+
+    <!--ResetFragment-->
+    <string name="reset_tips">将清除以下数据，所有数据不可恢复</string>
+    <string name="func_settings_record">眼镜功能设置记录</string>
+    <string name="local_usage_record">本地使用记录</string>
+    <string name="account_login_record">账号登录记录</string>
+    <string name="device_pairing_record">眼镜配对记录</string>
+    <string name="start_reset">开始恢复出厂</string>
+    <string name="resetting">恢复中...</string>
+    <string name="question_sure_reset">是否确定恢复出厂设置？</string>
+
+
+    <!-- 操作码 -->
+    <string name="op_failed">操作失败</string>
+    <string name="error_code">错误码</string>
+    <string name="error_msg">描述信息</string>
+
+    <string name="op_pair_device">配对设备</string>
+    <string name="op_scan_device">扫描设备</string>
+    <string name="op_connect_device">连接设备</string>
+    <string name="op_reconnect_history">回连设备</string>
+    <string name="op_remove_history">删除设备</string>
+    <string name="op_switch_device">切换设备</string>
+
+    <string name="op_sync_eq_info">同步音效模式信息</string>
+    <string name="op_set_eq_mode">设置音效模式</string>
+    <string name="op_sync_volume_info">同步音量信息</string>
+    <string name="op_set_volume">设置音量</string>
+    <string name="op_sync_battery_info">同步电量信息</string>
+    <string name="op_modify_device_name">修改设备名称</string>
+    <string name="op_get_storage_info">获取存储信息</string>
+    <string name="op_reset_device">恢复出厂设置</string>
+    <string name="op_sync_usb_online_state">同步USB在线状态</string>
+    <string name="op_switch_device_mode">切换设备模式</string>
+
+    <string name="op_start_ai_record">开启AI录音</string>
+    <string name="op_stop_ai_record">停止AI录音</string>
+    <string name="op_read_record_video_settings">读取录像配置</string>
+    <string name="op_set_record_video_settings">设置录像配置</string>
+    <string name="op_notify_resource_msg">通知资源信息</string>
+    <string name="op_enter_translation_mode">进入翻译模式</string>
+    <string name="op_exit_translation_mode">退出翻译模式</string>
+    <string name="op_sync_translation_mode">同步翻译模式信息</string>
+    <string name="op_ai_translation">AI翻译</string>
+    <string name="op_device_record">设备录音</string>
+    <string name="op_save_translation_record">保存翻译记录</string>
+    <string name="op_play_audio">播放音频</string>
+
+    <string name="op_firmware_ota">固件升级</string>
+
+    <string name="op_delete_file">删除文件</string>
+    <string name="op_delete_folder">删除所有文件</string>
+
+
+    <string name="input_image_code">输入图片验证码</string>
+    <string name="input_image_code_hint">请输入验证码</string>
+    <string name="click_refresh">刷新</string>
+    <string name="image_captcha">图形验证码</string>
+    <string name="can_not_see_it">看不清?换一张</string>
+    <string name="hint_input_sms_code">请输入验证码</string>
+    <string name="login_success">登录成功</string>
+    <string name="login_fail">登录失败</string>
+    <string name="login_no_network">登录失败，请确保手机处于可用网络</string>
+    <string name="login_network_error">登录失败，网络好像出点问题，请稍后再试</string>
+    <string name="reset_password_success">重置密码成功</string>
+    <string name="reset_password_error">重置密码失败</string>
+    <string name="phone_number_error">手机号格式错误</string>
+
+    <string name="phone_number_empty">手机号为空</string>
+    <string name="captcha_key_empty">验证码key为空，请刷新验证码</string>
+    <string name="input_image_captcha">请输入图形验证码</string>
+    <string name="fill_complete_info">请填写完整信息</string>
+    <string name="password_not_match">新密码输入不一致</string>
+    <string name="countdown_seconds">(%dS)</string>
+    <string name="edit">编辑</string>
+    <string name="read_write_image_and_video_permission">读写照片与视频</string>
+    <string name="edit_media_permission_tips">媒体编辑功能需要用户允许读写照片与视频</string>
+    <string name="select_all">全选</string>
+    <string name="select_none">全不选</string>
+    <string name="selected_items">已选择%d项</string>
+    <string name="selected_items_total">已选择%1$d/%2$d项</string>
+    <string name="delete_scope_tips">共%1$d个文件，列表只加载了%2$d个。请选择删除范围</string>
+    <string name="delete_scope_all">删除全部(%1$d)</string>
+    <string name="delete_scope_loaded">仅删已加载(%1$d)</string>
+    <string name="save_album_permission_tips">保存到相册功能需要用户允许写入手机存储器</string>
+    <string name="save_to_album_result">已保存到相册 (%1$d/%2$d)</string>
+    <string name="favorite_added">已添加%d项收藏</string>
+    <string name="favorite_removed">已取消%d项收藏</string>
+    <string name="edit_action_cancel_favorite">取消收藏</string>
+    <string name="delete_result">%d个文件已删除</string>
+    <string name="delete_partial_failed">部分文件删除失败（已删除%d个）</string>
+    <string name="delete_failed">删除文件失败</string>
+    <string name="gallery_set">相册设置</string>
+    <string name="auto_save">自动保存</string>
+    <string name="auto_save_tips">照片/视频同步到APP时，将自动保存至手机系统相册</string>
+    <string name="account_and_security">账号与安全</string>
+    <string name="change_phone_number">修改手机号</string>
+    <string name="change">更换</string>
+    <string name="change_phone_title">更换绑定的手机号？</string>
+    <string name="change_phone_tip">当前绑定的手机号码为\n%1$s</string>
+    <string name="delete_account">注销账号</string>
+    <string name="delete_account_desc">注销后账号不可恢复，是否继续？</string>
+    <string name="continue_text">继续</string>
+    <string name="logout">退出登录</string>
+    <string name="identity_verification">身份验证</string>
+    <string name="identity_verification_desc">为确认是您本人操作，请进行身份验证。</string>
+    <string name="sms_verification_code">短信验证码</string>
+    <string name="bind_new_phone">绑定新手机号</string>
+    <string name="experience_improvement_plan">体验改进计划</string>
+    <string name="feedback">意见反馈</string>
+    <string name="bind_new_phone_success">新手机号绑定成功</string>
+    <string name="identity_verification_desc2">为了您的账号安全，请先进行身份验证</string>
+    <string name="confirm_delete_account">确认注销</string>
+    <string name="delete_account_success">注销账号成功</string>
+    <string name="edit_profile">编辑资料</string>
+    <string name="avatar">头像</string>
+    <string name="user_name">用户名</string>
+    <string name="gender">性别</string>
+    <string name="birthday">生日</string>
+    <string name="take_photo">拍照</string>
+    <string name="select_from_album">从手机相册选择</string>
+    <string name="select_gender">选择你的性别</string>
+    <string name="female">女</string>
+    <string name="male">男</string>
+
+    <!-- UCrop 覆盖字符串 -->
+    <string name="user_name_hint">请输入用户名</string>
+    <string name="camera_permission_rationale">需要使用相机来拍摄照片</string>
+    <string name="camera_permission_denied">未授予相机权限，无法拍照</string>
+    <string name="camera_permission_never_ask">相机权限已被禁止，请在系统设置中开启</string>
+    <string name="storage_permission_rationale">需要访问存储空间来选择照片</string>
+    <string name="storage_permission_denied">未授予存储权限，无法选择照片</string>
+    <string name="storage_permission_never_ask">存储权限已被禁止，请在系统设置中开启</string>
+    <string name="create_image_file_failed">创建图片文件失败</string>
+    <string name="device_label">设备</string>
+    <string name="jl_glass">JL Glass</string>
+    <string name="problem_category">问题分类</string>
+    <string name="glasses_system_bluetooth">眼镜系统</string>
+    <string name="detailed_description">详细说明</string>
+    <string name="feedback_placeholder">请详细描述您当前反馈的故障问题，写明问题发生的具体路径，描述不清晰或者信息不完整可能会影响问题处理进度。</string>
+    <string name="add_image_video">添加图片/视频</string>
+    <string name="submit_feedback">提交</string>
+    <string name="character_count_format">%d/200</string>
+    <string name="feedback_image_limit">最多添加3张图片</string>
+    <string name="feedback_text_limit">最多200个字符</string>
+    <string name="feedback_desc_required">请输入问题描述</string>
+    <string name="feedback_category_required">请选择问题分类</string>
+    <string name="feedback_submit_success">反馈提交成功</string>
+
+    <!-- 完善资料 -->
+    <string name="complete_profile">完善资料</string>
+    <string name="complete_profile_subtitle">完善基础信息，为你带来更贴心更完整体验</string>
+    <string name="skip">跳过</string>
+    <string name="complete">完成</string>
+    <string name="birthday_date_format">选择生日</string>
+
+    <!-- App更新弹窗 -->
+    <string name="app_new_version">发现新版本</string>
+    <string name="app_version_prefix">V%s</string>
+    <string name="app_update_content">更新内容：</string>
+    <string name="update_later">暂不</string>
+    <string name="update_force_exit_title">暂不更新</string>
+    <string name="update_force_exit_tips">暂不更新将退出应用，是否确定？</string>
+    <string name="update_market_found_ask">在应用市场找到%s了吗？</string>
+    <string name="update_market_not_found">没找到</string>
+    <string name="update_market_found">已找到</string>
+
+    <!-- 意见反馈问题分类 -->
+    <string name="feedback_categories_type_1">眼镜系统</string>
+    <string name="feedback_categories_type_2">眼镜功能</string>
+    <string name="feedback_categories_type_3">App功能</string>
+    <string name="feedback_categories_type_4">眼镜盒功能</string>
+    <string name="feedback_categories_type_5">硬件问题</string>
+    <string name="feedback_categories_type_6">交互问题</string>
+    <string name="feedback_categories_type_7">其他</string>
+    <string name="please_login">请先登录</string>
+    <string name="go_download_page">去下载页</string>
+    <string name="ai">AI</string>
+    <string name="ai_chat">AI对话</string>
+    <string name="ai_chat_record">对话记录</string>
+    <string name="ai_record_record">录音记录</string>
+    <string name="ai_translate">AI翻译</string>
+    <string name="ai_translate_record">翻译记录</string>
+    <string name="ai_transcribe">转文字</string>
+    <string name="ai_no_records">暂无录音</string>
+    <string name="ai_chat_content_generated">内容由AI生成</string>
+    <!-- 通用网络提示：AI 对话收尾、检查更新失败共用 -->
+    <string name="tips_network_error">网络连接异常，请稍后重试</string>
+    <string name="tips_no_network">网络未连接，请检查网络设置</string>
+    <string name="tips_ai_chat_exiting_retry">AI 对话正在结束，请稍后重试</string>
+    <string name="tips_no_valid_audio">没有检测到语音，请靠近麦克风后重试</string>
+    <string name="tips_no_translation_result">未获得翻译结果，请靠近麦克风后重试</string>
+    <string name="ai_chat_tips_cloud_error">AI服务暂时不可用，请稍后重试</string>
+    <string name="copy_success">已复制至剪切板</string>
+
+    <!-- AI录音转文字弹窗 -->
+    <string name="transcribe_title">转文字</string>
+    <string name="select_audio_language">选择音频的语言</string>
+    <string name="translate_transcription">翻译转写内容</string>
+    <string name="translate_to">将音频翻译为</string>
+    <string name="submit_transcribe">提交转写</string>
+    <string name="submit_transcribe_and_translate">提交转写并翻译</string>
+    <string name="translation_language">翻译语言</string>
+    <string name="uploading_recording">上传录音文件</string>
+    <string name="uploading_tips">正在上传录音文件，转文字将在云端完成</string>
+    <string name="uploading_estimate">预计需要20秒，上传过程中请勿离开</string>
+    <string name="retry_transcribe_tips">音频已完成转写!\n重新转写会覆盖已转写的内容，已经完成的翻译将会被清空。</string>
+    <string name="retry_transcribe">重新转写</string>
+    <string name="transcribe_success">录音转写成功</string>
+    <string name="transcribe_success_translate_failed">录音转写成功，翻译失败</string>
+    <string name="transcribe_failed">录音转写失败</string>
+    <string name="transcribe_no_speech">未识别到说话人</string>
+    <string name="streaming_transcribe_title">转写中</string>
+    <string name="streaming_transcribe_tips">正在实时识别音频，生成转写文字</string>
+    <string name="streaming_transcribe_estimate">识别过程中请勿离开</string>
+
+    <string name="language_chinese">中文</string>
+    <string name="language_english">英语</string>
+    <string name="language_cantonese">粤语</string>
+    <string name="language_japanese">日语</string>
+    <string name="language_korean">韩语</string>
+    <string name="language_auto">自动</string>
+    <string name="language_german">德语</string>
+    <string name="language_french">法语</string>
+    <string name="language_russian">俄语</string>
+    <string name="export">导出</string>
+    <string name="export_audio_file">音频文件</string>
+    <string name="export_document">文档</string>
+    <string name="export_audio_document_zip">音频文件和文档（zip）</string>
+    <string name="rename">重命名</string>
+    <string name="remove_record">删除录音</string>
+    <string name="remove_record_tips">录音记录删除后将无法恢复，是否删除？</string>
+    <string name="rename_hint">请输入文件名</string>
+    <string name="button_gestures">按键手势</string>
+    <string name="trackpad_gestures">触控板手势</string>
+    <string name="trackpad_tab_media">媒体控制</string>
+    <string name="trackpad_tab_call">通话控制</string>
+
+    <!-- AI对话空状态 -->
+    <string name="aitalk_empty_title">还没有对话记录哦</string>
+    <string name="aitalk_empty_subtitle">戴上眼镜可以对小杰AI说</string>
+    <string name="aitalk_empty_example_1">“今天天气怎么样”</string>
+    <string name="aitalk_empty_example_2">“我面前的是什么植物”</string>
+    <string name="aitalk_empty_example_3">“播放一首林俊杰的歌”</string>
+    <string name="aitalk_empty_example_4">“给我讲个笑话吧”</string>
+    <string name="aitalk_empty_example_5">“森林里面有什么”</string>
+
+</resources>

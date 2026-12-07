@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4D000000">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clBottomSheet"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_c16_0_16_0_white_shape"
+        android:paddingStart="20dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="58dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_max="@dimen/dialog_max_width">
+
+        <!-- 标题行：选择你的性别 + 关闭 -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/select_gender"
+            android:textColor="#E6000000"
+            android:textSize="@dimen/text_normal_add1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/ivClose"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginEnd="12dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_close_gray"
+            app:layout_constraintBottom_toBottomOf="@+id/tvTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/tvTitle" />
+
+        <!-- 女 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clFemale"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="61dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tvTitle">
+
+            <FrameLayout
+                android:id="@+id/flFemaleAvatar"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <View
+                    android:id="@+id/vFemaleBg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_male_avatar" />
+
+                <View
+                    android:id="@+id/vFemaleSelected"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_gender_selected"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/ivFemaleAvatar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="1dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/img_gender_girl" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvFemaleLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/female"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/flFemaleAvatar" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 男 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clMale"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="54dp"
+            app:layout_constraintStart_toEndOf="@+id/clFemale"
+            app:layout_constraintTop_toTopOf="@+id/clFemale">
+
+            <FrameLayout
+                android:id="@+id/flMaleAvatar"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <View
+                    android:id="@+id/vMaleBg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_male_avatar" />
+
+                <View
+                    android:id="@+id/vMaleSelected"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_gender_selected"
+                    android:visibility="visible" />
+
+                <ImageView
+                    android:id="@+id/ivMaleAvatar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_margin="1dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/img_gender_boy" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvMaleLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/male"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/flMaleAvatar" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 确定按钮 -->
+        <TextView
+            android:id="@+id/btnConfirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_c22_blue_shape"
+            android:gravity="center"
+            android:paddingTop="11dp"
+            android:paddingBottom="10dp"
+            android:text="@string/confirm"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_normal"
+            app:layout_constraintTop_toBottomOf="@+id/clFemale" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

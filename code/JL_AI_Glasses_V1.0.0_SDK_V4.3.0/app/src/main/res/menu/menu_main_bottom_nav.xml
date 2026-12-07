@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/tabGlasses"
+        android:title="@string/glasses"
+        android:icon="@drawable/ic_tab_glasses_nor" />
+
+    <item
+        android:id="@+id/tabAI"
+        android:title="@string/ai"
+        android:icon="@drawable/ic_tab_ai_nor" />
+
+    <item
+        android:id="@+id/tabGallery"
+        android:title="@string/gallery"
+        android:icon="@drawable/ic_tab_gallery_nor" />
+
+    <item
+        android:id="@+id/tabMine"
+        android:title="@string/mine"
+        android:icon="@drawable/ic_tab_mine_nor" />
+</menu>

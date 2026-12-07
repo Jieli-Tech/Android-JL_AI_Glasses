@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    tools:context=".ui.function.translation.face_to_face.FaceToFaceTranslationFragment">
+
+    <include
+        android:id="@+id/viewToolBar"
+        layout="@layout/view_translation_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <View
+        android:id="@+id/viewLine"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/line_color"
+        app:layout_constraintBottom_toTopOf="@+id/clBottomBar" />
+
+    <LinearLayout
+        android:id="@+id/clBottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="8dp"
+        android:paddingBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_switch_language"
+            android:layout_width="85dp"
+            android:layout_height="wrap_content"
+            android:background="@color/text_transparent"
+            android:drawablePadding="4dp"
+            android:text="@string/language"
+            android:textColor="@color/gray_4D000000"
+            android:textSize="@dimen/text_13sp"
+            android:textStyle="bold"
+            app:drawableTopCompat="@drawable/ic_switch_language_gray"
+            app:layout_constraintBottom_toBottomOf="@+id/viewLongPressRecord"
+            app:layout_constraintEnd_toStartOf="@+id/viewLongPressRecord"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/viewLongPressRecord"
+            tools:ignore="UnusedAttribute" />
+
+        <include
+            android:id="@+id/viewLongPressRecord"
+            layout="@layout/view_long_press_record"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:id="@+id/btnDeviceRecord"
+            android:layout_width="85dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            tools:ignore="UseCompoundDrawables">
+
+            <ImageView
+                android:id="@+id/ivDeviceRecord"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_headset_record_black"
+                app:layout_constraintBottom_toTopOf="@+id/tv_device_record"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:id="@+id/tvDeviceRecord"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/control_glasses"
+                android:textColor="@color/black_E6000000"
+                android:textSize="@dimen/text_13sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/iv_device_record"
+                app:layout_constraintStart_toStartOf="@+id/iv_device_record"
+                app:layout_constraintTop_toBottomOf="@+id/iv_device_record" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTranslationRecord"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toTopOf="@+id/viewLine"
+        app:layout_constraintTop_toBottomOf="@+id/viewToolBar"
+        tools:itemCount="5"
+        tools:listitem="@layout/item_translation_record" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

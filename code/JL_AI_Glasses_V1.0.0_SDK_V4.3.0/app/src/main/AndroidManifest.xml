@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- AI 对话按网络处境分流（弱网重试 / 无网络提示）需要读取当前网络状态 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <!-- 声明 neverForLocation：本 App 不用蓝牙推导位置。Android 12+ 不声明时扫描依赖精确定位/定位服务，
+         用户只给「大致位置」时 startScan 成功但结果全空（NRF Connect 声明了就照常能扫） -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- 对于 Android 13 (API 33) 及以上，请求细粒度权限 -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+
+    <!-- 如果同时需要读取图片和视频，还需要在 Android 14 (API 34) 及以上请求此权限 -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+
+    <!-- Android 13+ 需要通知权限 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- 读取手机状态权限 -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- 录音权限 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- 音频路由权限：切换扬声器/通话音频设备 -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- 日历权限：AI 对话的日程提醒工具(add_schedule/delete_schedule)要写进手机系统日历, 并支持按时间窗删除。
+         两个权限都没有 API 级别上限, 故不加 maxSdkVersion(本项目也不用这个写法)。
+         这里**不要**顺手补 SCHEDULE_EXACT_ALARM: 闹钟不是我们排的 —— 我们只往日历 provider 写数据,
+         到点弹通知是系统日历 App 自己的事, 精确闹钟权限属于它。 -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+
+    <!-- 电池优化，白名单 -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- 相机非必需 -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!--
+        分享导出文件前要 queryIntentActivities 找出能收 ACTION_SEND 的应用，逐个预授权读权限。
+        targetSdk >= 30 有包可见性过滤，不声明这里就只看得见系统包，微信/QQ 等收不到授权，
+        表现为部分机型分享后打不开文件。注意别改用 QUERY_ALL_PACKAGES —— 那是读取应用列表，
+        属敏感权限（要进隐私政策，Play 也限制用途）。
+        mimeType 必须 */*：导出走的是 audio/*、docx、zip 三种 type，写死任一个都匹配不到另外两个。
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="*/*" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".GlassesApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JL_AI_Glasses"
+        tools:replace="android:allowBackup">
+        <service
+            android:name=".service.ForegroundService"
+            android:enabled="true"
+            android:exported="true"
+            android:foregroundServiceType="connectedDevice"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name=".ui.base.CommonActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+            android:exported="false" />
+        <activity
+            android:name=".ui.launcher.LauncherActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|uiMode"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- 这里必须是 singleTask，不能用 singleInstance。
+             MainActivity 是 App 的主界面，所有子页面(CommonActivity 等)都由它拉起；
+             而 singleInstance 的 task 只容纳它自己，系统会给**从它启动的每一个子页面**强加
+             FLAG_ACTIVITY_NEW_TASK(见 ActivityStarter.computeLaunchingTaskFlags 的
+             mSourceRecord.launchMode == LAUNCH_SINGLE_INSTANCE 分支)，App 的界面就被拆成
+             「MainActivity」和「子页面」两个 task。后果是：切后台再切回来恢复的是子页面那个 task，
+             用户按返回把子页面清空后不会落回主页，屏幕上 App 直接消失(加上 MainActivity.onDestroy
+             的 exitProcess，看着就像 App 被杀)；再点图标又因为 LauncherActivity 是唯一 LAUNCHER
+             入口而先过一遍启动页，于是成了「App 重启」的假象。
+             singleTask 同样保证全局单实例，但不会传播该 flag，子页面会留在同一个 task。 -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="true"
+            android:launchMode="singleTask"></activity>
+        <activity
+            android:name=".ui.gallery.MediaPreviewActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.qrcode.QRCodeScanActivity"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density|touchscreen|navigation"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/CameraScanTheme" />
+
+        <!-- UCrop 裁剪 Activity -->
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:theme="@style/Theme.AppCompat.NoActionBar" />
+        <activity
+            android:name=".ui.CustomUCropActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize"
+            android:exported="false"
+            android:launchMode="singleTop" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+    </application>
+
+</manifest>

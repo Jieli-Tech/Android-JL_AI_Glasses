@@ -1,0 +1,43 @@
+
+
+JL_AI_Glasses_V1.0.0_57-debug
+
+更新内容:
+1. 增加相册功能
+2. 增加USB导入设备文件功能
+3. 增加蓝牙设备管理功能
+4. 增加音效\音量调节功能
+5. 增加AI录音功能
+6. 增加AI翻译功能
+7. 增加AI对话功能(含图片识别)
+8. 增加用户管理功能
+9. 增加系统设置功能
+
+蒲公英链接: https://www.pgyer.com/jlaiglasses
+
+
+PS: 
+1. 因为Github不允许单个文件大于100Mb，所以测试APK放在蒲公英。
+2. 蒲公英有多个测试版本，请按照版本号下载。
+
+
+
+
+JL_AI_Glasses_V1.0.0_57-debug
+
+Updates:
+1. Added photo gallery functionality
+2. Added support for importing files from devices via USB
+3. Added Bluetooth device management
+4. Added sound effects and volume adjustment
+5. Added AI recording functionality
+6. Added AI translation functionality
+7. Added AI conversation functionality (including image recognition)
+8. Added user management
+9. Added system settings
+
+Pgyer link: https://www.pgyer.com/jlaiglasses
+
+PS:
+1. Since GitHub does not allow individual files larger than 100MB, the test APK has been hosted on Pgyer.
+2. Pgyer contains multiple test versions; please download the appropriate one based on the version number.

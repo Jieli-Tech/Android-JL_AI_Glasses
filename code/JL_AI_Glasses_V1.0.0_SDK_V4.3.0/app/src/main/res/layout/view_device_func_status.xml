@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp">
+
+    <TextView
+        android:id="@+id/tvBatteryPower"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:textColor="@color/black_CC000000"
+        android:textSize="@dimen/text_13sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:drawableStartCompat="@drawable/ic_battery_3"
+        tools:text="61%" />
+
+    <View
+        android:id="@+id/viewLineUsb"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="@color/gray_878787"
+        app:layout_constraintBottom_toBottomOf="@+id/tvBatteryPower"
+        app:layout_constraintStart_toEndOf="@+id/tvBatteryPower"
+        app:layout_constraintTop_toTopOf="@+id/tvBatteryPower" />
+
+    <ImageView
+        android:id="@+id/ivUsbState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/ic_usb_black"
+        app:layout_constraintBottom_toBottomOf="@+id/tvBatteryPower"
+        app:layout_constraintStart_toEndOf="@+id/viewLineUsb"
+        app:layout_constraintTop_toTopOf="@+id/tvBatteryPower" />
+
+    <View
+        android:id="@+id/viewLineWifi"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="@color/gray_878787"
+        app:layout_constraintBottom_toBottomOf="@+id/tvBatteryPower"
+        app:layout_constraintStart_toEndOf="@+id/ivUsbState"
+        app:layout_constraintTop_toTopOf="@+id/tvBatteryPower" />
+
+    <TextView
+        android:id="@+id/tvWifiState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:drawableStart="@drawable/ic_wifi_black"
+        android:drawablePadding="4dp"
+        android:gravity="center"
+        android:textColor="@color/black_CC000000"
+        android:textSize="@dimen/text_13sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/tvBatteryPower"
+        app:layout_constraintStart_toEndOf="@+id/viewLineWifi"
+        app:layout_constraintTop_toTopOf="@+id/tvBatteryPower"
+        tools:text="Technology Park" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/groupUsbState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="viewLineUsb, ivUsbState"
+        tools:visibility="visible" />
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/groupWifiState"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="viewLineWifi, tvWifiState"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

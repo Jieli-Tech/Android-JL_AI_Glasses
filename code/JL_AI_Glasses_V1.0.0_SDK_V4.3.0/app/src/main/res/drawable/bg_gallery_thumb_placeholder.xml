@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 相册网格缩略图的占位底：图片/视频解出来之前先铺这层灰，避免滚动时格子一块白一块灰地闪 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/gray_DFDFDF" />
+</shape>

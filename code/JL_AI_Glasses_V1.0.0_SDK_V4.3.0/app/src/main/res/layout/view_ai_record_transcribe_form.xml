@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    转写弹窗 · 页面1：源语种 + 翻译开关 + 提交
+    merge 根：内容直接铺进 TranscribeFormView（它本身就是 ConstraintLayout），
+    少一层嵌套，也让 layout_constraint* 直接以该 View 为 parent。
+-->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 标题 -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/transcribe_title"
+        android:textColor="@color/black_E6000000"
+        android:textSize="@dimen/text_16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 关闭按钮 -->
+    <ImageView
+        android:id="@+id/btnClose"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:padding="8dp"
+        android:src="@drawable/ic_close_gray"
+        app:layout_constraintBottom_toBottomOf="@+id/tvTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="ContentDescription" />
+
+    <!-- 选择音频语言 -->
+    <TextView
+        android:id="@+id/tvLanguageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/select_audio_language"
+        android:textColor="#99000000"
+        android:textSize="11sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitle" />
+
+    <!-- 语言网格 第1行（药丸在代码里按 SOURCE_LANGUAGES 建） -->
+    <LinearLayout
+        android:id="@+id/llLanguageRow1"
+        android:layout_width="0dp"
+        android:layout_height="38dp"
+        android:layout_marginTop="10dp"
+        android:gravity="start"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvLanguageLabel" />
+
+    <!-- 语言网格 第2行 -->
+    <LinearLayout
+        android:id="@+id/llLanguageRow2"
+        android:layout_width="0dp"
+        android:layout_height="38dp"
+        android:layout_marginTop="8dp"
+        android:gravity="start"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llLanguageRow1" />
+
+    <!-- 翻译开关行 -->
+    <LinearLayout
+        android:id="@+id/llTranslateSwitch"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llLanguageRow2">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/translate_transcription"
+            android:textColor="@color/black_E6000000"
+            android:textSize="15sp" />
+
+        <com.kyleduo.switchbutton.SwitchButton
+            android:id="@+id/swTranslate"
+            style="@style/SwitchButton"
+            android:layout_width="40dp"
+            android:layout_height="24dp"
+            tools:checked="true" />
+    </LinearLayout>
+
+    <!-- 目标语言选择行（翻译开关打开时才显示） -->
+    <LinearLayout
+        android:id="@+id/llTargetLanguage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llTranslateSwitch"
+        tools:visibility="visible">
+
+        <TextView
+            android:id="@+id/tvTranslateToLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/translate_to"
+            android:textColor="@color/black_E6000000"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/tvTargetLanguageDisplay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:textColor="#99000000"
+            android:textSize="14sp"
+            tools:text="中文 → 英语" />
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="8dp"
+            android:src="@drawable/ic_small_right_arrow_gray"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
+
+    <!-- 提交转写按钮 -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_marginTop="43dp"
+        android:background="@drawable/bg_c22_blue_shape"
+        android:stateListAnimator="@null"
+        android:text="@string/submit_transcribe_and_translate"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/llTargetLanguage" />
+
+</merge>

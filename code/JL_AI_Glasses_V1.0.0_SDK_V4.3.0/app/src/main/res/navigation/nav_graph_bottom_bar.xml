@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_bottom_bar"
+    app:startDestination="@id/menuBottomNavGlasses">
+
+    <fragment
+        android:id="@+id/menuBottomNavGlasses"
+        android:name="com.jieli.ai.glasses.ui.glasses.GlassesFragment"
+        android:label="@string/glasses" />
+
+    <fragment
+        android:id="@+id/menuBottomNavGallery"
+        android:name="com.jieli.ai.glasses.ui.gallery.GalleryFragment"
+        android:label="@string/gallery" />
+</navigation>

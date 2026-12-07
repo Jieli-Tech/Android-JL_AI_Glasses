@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    tools:context=".ui.settings.storage.StorageSpaceFragment">
+
+    <include
+        android:id="@+id/viewTopBar"
+        layout="@layout/view_top_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/bg_color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/viewTopBar">
+
+        <com.jieli.ai.glasses.ui.widget.CircleProgressView
+            android:id="@+id/pbStorage"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginTop="68dp"
+            app:cpvGradientEndColor="@color/green_67D24C"
+            app:cpvGradientStartColor="@color/green_A3D61F"
+            app:cpvStrokeWidth="20dp"
+            app:cpvSubtitleTextColor="@color/gray_80000000"
+            app:cpvSubtitleTextSize="@dimen/text_13sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:cpvProgress="86"
+            tools:cpvSubtitleText="已使用 27.5 GB/32 GB" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clStorageMessage"
+            android:layout_width="match_parent"
+            android:layout_height="85dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/bg_c8_white_shape"
+            app:layout_constraintTop_toBottomOf="@+id/pbStorage">
+
+            <View
+                android:id="@+id/viewMidLine"
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@color/gray_14000000"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tvUsed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/dot_c1_green_shape"
+                android:drawablePadding="4dp"
+                android:gravity="center"
+                android:text="@string/used"
+                android:textColor="@color/black_66000000"
+                android:textSize="@dimen/text_13sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/tvUsedValue"
+                app:layout_constraintStart_toStartOf="@+id/tvUsedValue"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvUsedValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/text_24sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@+id/viewMidLine"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/tvUsed"
+                app:layout_constraintVertical_chainStyle="packed"
+                tools:text="27.5 GB" />
+
+            <TextView
+                android:id="@+id/tvRemaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:drawableStart="@drawable/dot_c1_gray_shape"
+                android:drawablePadding="4dp"
+                android:text="@string/remaining"
+                android:textColor="@color/black_66000000"
+                android:textSize="@dimen/text_13sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toTopOf="@+id/tvRemainingValue"
+                app:layout_constraintStart_toStartOf="@+id/tvRemainingValue"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintVertical_chainStyle="packed" />
+
+            <TextView
+                android:id="@+id/tvRemainingValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/text_color"
+                android:textSize="@dimen/text_24sp"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/viewMidLine"
+                app:layout_constraintTop_toBottomOf="@+id/tvRemaining"
+                app:layout_constraintVertical_chainStyle="packed"
+                tools:text="4.5 GB" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

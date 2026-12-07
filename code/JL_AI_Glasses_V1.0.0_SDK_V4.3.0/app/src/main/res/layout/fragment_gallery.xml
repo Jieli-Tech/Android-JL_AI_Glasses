@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="16dp"
+            app:layout_scrollFlags="scroll|enterAlways">
+
+            <TextView
+                android:id="@+id/tvGallery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/gallery"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal_add5"
+                android:textStyle="bold"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/btnAction"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="8dp"
+                android:src="@drawable/ic_gallery_edit"
+                android:visibility="visible"
+                app:layout_constraintBottom_toBottomOf="@id/btnSetting"
+                app:layout_constraintEnd_toStartOf="@id/btnSetting"
+                app:layout_constraintTop_toTopOf="@id/btnSetting"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/btnSetting"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="8dp"
+                android:src="@drawable/ic_gallery_settle"
+                app:layout_constraintBottom_toBottomOf="@id/tvGallery"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tvGallery"
+                tools:ignore="ContentDescription" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- 分类 Tab：与翻译记录页/日程提醒页共用 TabAdapter + item_tab 的样式 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTab"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:overScrollMode="never"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:scrollbars="none"
+            tools:itemCount="4"
+            tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_tab"
+            tools:orientation="horizontal" />
+
+        <FrameLayout
+            android:id="@+id/llUsbDeviceState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="10dp"
+            android:background="@drawable/bg_gallery_sync_files"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="14dp">
+
+            <!-- 「导入设备文件」提示栏：只在「查到了新文件、等用户勾选」时由代码显示。
+                 默认 gone 是为了不让它在页面刚建好、同步状态还没到达时先闪一下 -->
+            <LinearLayout
+                android:id="@+id/llUsbInsertingLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:drawablePadding="6dp"
+                    android:text="@string/import_device_files"
+                    android:textColor="#B3000000"
+                    android:textSize="@dimen/text_normal"
+                    app:drawableStartCompat="@drawable/ic_gallery_sync_files" />
+
+                <TextView
+                    android:id="@+id/tvSyncDeviceFiles"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/btn_border_radius13"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/usb_sync_select_file"
+                    android:textColor="#FF3D9AFF" />
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/clImportingLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/ivMediaFileIcon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/ic_importing_media"
+                    android:contentDescription="@null"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvTransferring"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="@string/transferring_files"
+                    android:textColor="#B3000000"
+                    android:textSize="@dimen/text_small_sub1"
+                    app:layout_constraintBottom_toTopOf="@id/lpiProgress"
+                    app:layout_constraintStart_toEndOf="@id/ivMediaFileIcon"
+                    app:layout_constraintTop_toTopOf="@id/ivMediaFileIcon" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/lpiProgress"
+                    android:layout_width="0dp"
+                    android:layout_height="5dp"
+                    android:layout_marginStart="8dp"
+                    app:indicatorColor="#FF3D9AFF"
+                    app:layout_constraintBottom_toBottomOf="@id/ivMediaFileIcon"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/ivMediaFileIcon"
+                    app:layout_constraintTop_toBottomOf="@id/tvTransferring"
+                    app:trackColor="#FFCDD5E0"
+                    tools:progress="50" />
+
+                <TextView
+                    android:id="@+id/tvProgressText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="#80000000"
+                    android:textSize="@dimen/text_small_sub1"
+                    app:layout_constraintBottom_toTopOf="@id/lpiProgress"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/ivMediaFileIcon"
+                    tools:text="4/50" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <TextView
+                android:id="@+id/tvImportDoneLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="14dp"
+                android:drawablePadding="4dp"
+                android:textColor="#B3000000"
+                android:textSize="@dimen/text_normal"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_green_done"
+                tools:text="24个文件已传输完成" />
+
+            <LinearLayout
+                android:id="@+id/llImportFailedLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tvImportFailedMsg"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:drawablePadding="6dp"
+                    android:text="@string/fail_to_transfer"
+                    android:textColor="#FFF53F3F"
+                    android:textSize="@dimen/text_normal"
+                    app:drawableStartCompat="@drawable/ic_red_error" />
+
+                <TextView
+                    android:id="@+id/tvRetrySyncDeviceFiles"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/btn_border_radius13"
+                    android:clickable="true"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:text="@string/retry"
+                    android:textColor="#FFF53F3F"
+                    android:textSize="@dimen/text_small" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/clToolbarEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="24dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_select_tip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/selected_items"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal_add3"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_select_all"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="@string/select_all"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal"
+                android:visibility="visible"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_select_tip"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/tv_select_tip" />
+
+            <TextView
+                android:id="@+id/tv_select_none"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="@string/select_none"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_select_tip"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/tv_select_tip" />
+
+            <TextView
+                android:id="@+id/tv_edit_finish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:text="@string/finish"
+                android:textColor="#E6000000"
+                android:textSize="@dimen/text_normal"
+                app:layout_constraintBottom_toBottomOf="@+id/tv_select_tip"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/tv_select_tip" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvGallery"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="16dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

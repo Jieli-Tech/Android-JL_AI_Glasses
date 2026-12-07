@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvStep1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/bg_c8_blue_shape"
+        android:paddingStart="8dp"
+        android:paddingTop="1dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="1dp"
+        android:text="1"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvStep1Value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:text="@string/ready_step_1"
+        android:textColor="@color/black_B3000000"
+        android:textSize="@dimen/text_14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvStep1"
+        app:layout_constraintTop_toTopOf="@+id/tvStep1" />
+
+    <View
+        android:id="@+id/viewLine1"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="@color/gray_979797"
+        app:layout_constraintBottom_toTopOf="@+id/tvStep2"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep1"
+        app:layout_constraintStart_toStartOf="@+id/tvStep1"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep1" />
+
+    <TextView
+        android:id="@+id/tvStep2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:background="@drawable/bg_c8_blue_shape"
+        android:paddingStart="8dp"
+        android:paddingTop="1dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="1dp"
+        android:text="2"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/tvStep1"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep1" />
+
+    <TextView
+        android:id="@+id/tvStep2Value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:text="@string/ready_step_2"
+        android:textColor="@color/black_B3000000"
+        android:textSize="@dimen/text_14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvStep2"
+        app:layout_constraintTop_toTopOf="@+id/tvStep2" />
+
+    <ImageView
+        android:id="@+id/ivGlassesDesign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/img_glasses_design"
+        app:layout_constraintStart_toStartOf="@+id/tvStep2Value"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep2Value" />
+
+    <TextView
+        android:id="@+id/tvStep3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="42dp"
+        android:background="@drawable/bg_c8_blue_shape"
+        android:paddingStart="8dp"
+        android:paddingTop="1dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="1dp"
+        android:text="3"
+        android:textColor="@color/white"
+        android:textSize="@dimen/text_16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/tvStep2"
+        app:layout_constraintTop_toBottomOf="@+id/ivGlassesDesign" />
+
+    <TextView
+        android:id="@+id/tvStep3Value"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:textColor="@color/black_B3000000"
+        android:textSize="@dimen/text_14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/tvStep3"
+        app:layout_constraintTop_toTopOf="@+id/tvStep3"
+        android:text="@string/ready_step_3" />
+
+    <View
+        android:id="@+id/viewLine2"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="@color/gray_979797"
+        app:layout_constraintBottom_toTopOf="@+id/tvStep3"
+        app:layout_constraintEnd_toEndOf="@+id/tvStep2"
+        app:layout_constraintStart_toStartOf="@+id/tvStep2"
+        app:layout_constraintTop_toBottomOf="@+id/tvStep2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

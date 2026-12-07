@@ -1,0 +1,5 @@
+/build
+/.gradle
+# 只忽略构建产物目录。原先写作 `debug`（未锚定），把源码包 `.../chat/debug/` 也一并吞掉了 ——
+# 该目录下的源码（AsrAudioDumper）在本地能编译、clone 下来必然报找不到符号，故锚定到仓库根。
+/debug

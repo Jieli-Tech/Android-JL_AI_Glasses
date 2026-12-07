@@ -1,0 +1,676 @@
+<resources>
+    <string name="app_name">JL_AI_Glasses</string>
+
+    <!-- Device Connection -->
+    <string name="connection_disconnected">Disconnected</string>
+    <string name="connection_connecting">Connecting</string>
+    <string name="connection_connected">Connected</string>
+
+    <!--TipsDialog-->
+    <string name="tips">Tips</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">OK</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="i_know">I Know</string>
+    <string name="not_setting">Do not set yet</string>
+    <string name="go_to_setting">Go to settings</string>
+    <string name="should_we_continue">Should we continue?</string>
+
+    <!-- Permission -->
+    <string name="tips_connect_bt_permission">Searching for or connecting to Bluetooth devices requires user permission to access nearby devices.</string>
+    <string name="tips_scan_bt_location_permission">Searching for Bluetooth devices requires user permission to access location information.</string>
+    <string name="tips_missing_gps_service">Lack of GPS services</string>
+    <string name="tips_scan_bt_gps_service">Searching for Bluetooth devices requires user permission to use location services.</string>
+    <string name="tips_ble_scan_location_hint">Can\'t find devices? Try turning on location services and retry.</string>
+    <string name="tips_bt_is_close">Bluetooth is off</string>
+    <string name="tips_open_bt">Pairing devices requires user permission to use the Bluetooth function.</string>
+    <string name="tips_permission_denied">The application\'s request for (%1$s) permission failed. Please grant the permission to the user in the settings interface.</string>
+    <string name="connect_bt_permission">Operating Bluetooth devices</string>
+    <string name="scan_bt_location_permission">Access Location Information</string>
+    <string name="read_write_storage_permission">Read/write memory</string>
+    <string name="mic_permission">Using Microphone</string>
+    <string name="camera_permission">Using Camera</string>
+    <string name="calendar_permission">Using Calendar</string>
+    <string name="calendar_permission_desc">The AI assistant needs calendar permission to add reminders to your phone calendar and delete them.</string>
+
+    <!--ForegroundService-->
+    <string name="tips_post_notifications_permission">Push services require users to grant push message permissions.</string>
+    <string name="post_notifications_permission">Push notifications</string>
+    <string name="tips_app_running">Application is running.</string>
+
+    <!--LauncherActivity-->
+    <string name="app_slogan">Enjoy a smart life and a new vision</string>
+    <string name="tips_exit_app">Click again to exit the application.</string>
+
+    <!--AI Plan Dialog-->
+    <string name="user_experience_and_ai_plan">User Experience and AI Improvement Plan</string>
+    <string name="user_experience_plan">User Experience Program</string>
+    <string name="user_experience_plan_desc">Enabling this means sharing more relevant data on how you use the "%1$s" APP features, helping JieLi provide you with better product services. You can change your decision later in "My" section. All analyses follow a $2%s.</string>
+    <string name="ai_plan">JieLi AI Improvement Plan</string>
+    <string name="ai_plan_desc">Enabling this feature means sharing your interactive recording and transcription of the language assistant function, helping JieLi provide you with better product services. All analyses follow %1$s.</string>
+    <string name="enter_app">Enter Application</string>
+
+    <!--LoginFragment-->
+    <string name="welcome_user">Hello,\nWelcome to JieLi AI Glasses</string>
+    <string name="login_note">An account will be automatically created for unregistered phone numbers.</string>
+    <string name="hint_input_phone_number">Please enter your mobile phone number.</string>
+    <string name="hint_input_password">Please enter your password.</string>
+    <string name="tips_password_max_length">Password can be up to %1$d characters</string>
+    <string name="area_code_china">+86</string>
+    <string name="tips_agree_protocols">I have read and agree to #### and ****</string>
+    <string name="tips_agree_protocol_first">Please read and agree to the User Service Agreement and Privacy Policy first</string>
+    <string name="user_agreement">User Agreement</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="get_sms_code">Get Verification Code</string>
+    <string name="login">Login</string>
+    <string name="password_login">Password Login</string>
+    <string name="code_login">Code Login/Register</string>
+    <string name="forget_password">Forget Password?</string>
+    <string name="wrong_password">Wrong Password</string>
+
+    <!--SmsCodeFragment-->
+    <string name="input_sms_code">Please enter verification code.</string>
+    <string name="tips_send_sms_code">We have sent a verification code to your mobile phone number ending in %1$s.</string>
+    <string name="resend_sms_code">Resend Verification Code</string>
+    <string name="tips_sms_code_error">Verification code incorrect, please try again.</string>
+
+    <!--ResetPasswordFragment-->
+    <string name="reset_password">Reset Password</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="send_sms_code">Send Code</string>
+    <string name="new_password">New Password</string>
+    <string name="hint_input_pwd_pwd">Please set a new password consisting of 6-12 characters and a combination of letters and numbers.</string>
+    <string name="hint_input_pwd_again">Enter the new password again</string>
+    <string name="send_code_again">Resend Code</string>
+    <string name="sms_code_error">Verification Code Error</string>
+    <string name="tips_phone_number_empty">The phone number cannot be empty.</string>
+    <string name="tips_new_password_error">The new password was entered incorrectly.</string>
+
+    <!-- Glasses -->
+    <string name="glasses">Glasses</string>
+    <string name="tips_welcome_use_glasses">Welcome to JieLi AI Glasses</string>
+    <string name="tips_use_glasses">Let\'s embark on the journey of experiencing smart glasses!</string>
+    <string name="pairing_glasses">Pairing Glasses</string>
+    <string name="connect_glasses">Connect Glasses</string>
+
+    <string name="sound_effects_mode">Sound Effects Mode</string>
+    <string name="eq_standard_mode">Standard</string>
+    <string name="eq_rock_mode">Rock</string>
+    <string name="eq_pop_mode">Pop</string>
+    <string name="eq_classic_mode">Classic</string>
+    <string name="eq_jazz_mode">Jazz</string>
+    <string name="eq_country_mode">Country</string>
+    <string name="eq_custom_mode">Custom</string>
+
+    <string name="reset_eq_params">Reset</string>
+
+    <string name="device_volume">Device Volume</string>
+
+    <string name="ai_record">AI Recording</string>
+    <string name="live_recording">Live Recording</string>
+    <string name="live_recording_desc">Record live audio in small meeting rooms or face-to-face scenarios. If no call is in progress when recording begins, "Live Recording" will automatically start.</string>
+    <string name="call_recording">Call Recording</string>
+    <string name="call_recording_desc">Record audio from system calls and internet calls (such as Lark, WeChat, etc.). If a call is in progress when you start recording, "Call Recording" will start automatically.</string>
+    <string name="do_not_remind_again">Don\'t remind me again</string>
+    <string name="start_recording">Start Recording</string>
+    <string name="tips_ai_record_success">The audio file has been saved to the glasses.</string>
+
+    <string name="func_camera_settings">Camera</string>
+    <string name="func_ai_translation">Translation Exchange</string>
+    <string name="func_gesture_settings">Gesture Settings</string>
+    <string name="func_schedule_reminders">Schedule Reminders</string>
+
+    <string name="tips_reconnect_history_timeout">The device is not nearby.</string>
+    <string name="tips_reconnect_history_failed">Failed to reconnect to the device.</string>
+
+    <!-- Pair Device Dialog -->
+    <string name="ready_to_begin">Ready to begin</string>
+    <string name="device_scanning">Search Devices...</string>
+    <string name="tips_not_found_device">No device found?</string>
+    <string name="manual_pairing">Manual Pairing</string>
+    <string name="tips_select_device">Please select the glasses you wish to pair.</string>
+    <string name="start_pairing">Start Pairing</string>
+    <string name="pairing">Pairing...</string>
+    <string name="pairing_successful">Pairing Successful</string>
+    <string name="pairing_failed">Pairing Failed</string>
+    <string name="finish">Finish</string>
+    <string name="retry">Retry</string>
+    <string name="start">Start</string>
+
+    <string name="ready_pairing">Preparing to pair</string>
+    <string name="ready_step_1">Please turn on the glasses and confirm that the blue indicator light is flashing.</string>
+    <string name="ready_step_2">If the blue indicator light does not flash after the glasses are turned on, please fold the temples and press and hold the button for 8 seconds until the blue indicator light flashes.</string>
+    <string name="ready_step_3">Click the "Next" button below.</string>
+    <string name="next_step">Next Step</string>
+
+    <!-- History List Dialog -->
+    <string name="my_devices">My Devices</string>
+    <string name="remove_bound">Unpairing</string>
+    <string name="add_glasses">Add Glasses</string>
+    <string name="tips_remove_history">Do you want to unpair your glasses from your phone?</string>
+    <string name="click">Click</string>
+    <string name="tips_click_to_reconnect">If the device is not connected, clicking will initiate a reconnection.</string>
+    <string name="long_press">Long Press</string>
+    <string name="long_press_to_remove_history">Long press will unpair the device.</string>
+
+    <!-- CameraSettingsFragment -->
+    <string name="video_recording_duration">Video Recording Duration</string>
+
+    <!--TranslationDialog-->
+    <string name="face_to_face_translation">Face to Face Translation</string>
+    <string name="face_to_face_translation_desc">One person holds a mobile phone, and the other wears glasses; two-way translation is possible.</string>
+    <string name="simultaneous_interpreting">Simultaneous Interpreting</string>
+    <string name="simultaneous_interpreting_desc">Bring your phone close to the audio source, and the glasses will play the translated audio.</string>
+    <string name="record_audio_permission">The translation function requires the user to allow microphone recording.</string>
+    <string name="read_phone_state_permission">The translation function requires the user to grant permission to access the phone\'s status.</string>
+    <string name="tips_ignore_battery_optimizations">We need backend permissions to ensure that translation data is not suspended by the system, thus preventing translation function from malfunctioning.</string>
+    <string name="tips_ignore_battery_optimizations_denied">Please go to the system page to set the battery whitelist.</string>
+
+    <string name="select_language">Select Language</string>
+    <string name="translating">Translating...</string>
+    <string name="paused">Paused</string>
+    <string name="idle">Idle</string>
+    <string name="missing_translation_auth_msg">Missing AI authorization</string>
+    <string name="translation_auth_msg_expired">AI authorization has expired, please scan QR code again</string>
+    <string name="common_languages">Common Languages</string>
+    <string name="all_languages">All</string>
+    <string name="player_side">Player Side</string>
+    <string name="receiver_side">Receiver Side</string>
+    <string name="mobile_side">Mobile Side</string>
+    <string name="glasses_side">Glasses Side</string>
+
+    <!-- Language Names -->
+    <string name="lang_ar">Arabic</string>
+    <string name="lang_bg">Bulgarian</string>
+    <string name="lang_pl">Polish</string>
+    <string name="lang_fa">Persian</string>
+    <string name="lang_da">Danish</string>
+    <string name="lang_de">German</string>
+    <string name="lang_ru">Russian</string>
+    <string name="lang_fr">French</string>
+    <string name="lang_fi">Finnish</string>
+    <string name="lang_ko">Korean</string>
+    <string name="lang_nl">Dutch</string>
+    <string name="lang_la">Latin</string>
+    <string name="lang_ms">Malay</string>
+    <string name="lang_pt">Portuguese</string>
+    <string name="lang_pt_br">Portuguese (Brazil)</string>
+    <string name="lang_ja">Japanese</string>
+    <string name="lang_sv">Swedish</string>
+    <string name="lang_th">Thai</string>
+    <string name="lang_tr">Turkish</string>
+    <string name="lang_es_mx">Spanish</string>
+    <string name="lang_it">Italian</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Indonesian</string>
+    <string name="lang_vi">Vietnamese</string>
+    <string name="lang_zh">Chinese</string>
+    <string name="lang_zh_hant">Chinese (Traditional)</string>
+
+    <!--RecordTranslationFragment-->
+    <string name="exit_simultaneous_interpreting">Are you sure you want to exit simultaneous interpretation and delete the translation history?</string>
+    <string name="recording_failed">Recording Failed</string>
+    <string name="translation_failed">Translation Failed</string>
+
+    <!--FaceToFaceTranslationFragment-->
+    <string name="hold_to_speak">Hold to speak</string>
+    <string name="release_to_send_or_swipe_up_to_cancel">Release to send/swipe up to cancel</string>
+    <string name="release_cancel">Release Cancel</string>
+    <string name="exit_face_to_face_translation">Are you sure you want to exit face-to-face translation?</string>
+    <string name="language">Language</string>
+    <string name="control_glasses">Control Glasses</string>
+    <string name="stop_device_record">Stop Recording</string>
+    <string name="playback_failed">Playback Failed</string>
+
+    <!-- 同声传译 AST v2.0 -->
+    <string name="ast_auth_missing">Missing auth credentials: appKey or accessKey</string>
+    <string name="ast_connect_failed">Connection failed</string>
+    <string name="ast_unknown_error">Unknown error</string>
+
+    <!--Scan QR Code-->
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="add_auth_message_success">AI certification information has been added</string>
+    <string name="scan_code_tips">Please scan the correct QR code</string>
+    <string name="camera_permission_desc">The QR code scanning function requires the user to allow the use of the camera function</string>
+    <string name="camera_permission_denied_tips">The code scanning function requires the use of the camera function. Please go to the system\'s permission management page to authorize</string>
+    <string name="select_photo_storage_permission">The picture selection function requires the user to allow access to the phone storage.</string>
+
+    <!--SessionRecordFragment-->
+    <string name="pause">Pause</string>
+    <string name="playback">Play</string>
+    <string name="play_failed">Play (%1$s) failed</string>
+
+    <!--TranslationRecordFragment-->
+    <string name="deleting">Deleting...</string>
+    <string name="delete_record_failed">Failed to delete record</string>
+    <string name="no_translation_record">No translation records yet.</string>
+
+    <!--ScheduleRemindersFragment-->
+    <string name="in_plan">Planning</string>
+    <string name="expired">Expired</string>
+    <string name="tips_no_schedule">No Schedule Yet</string>
+    <string name="desc_no_schedule">Wearing glasses, try saying, "Xiao Jie, Xiao Jie, add a gym reminder for 3 PM."</string>
+    <string name="delete_schedule_failed">Failed to delete the schedule.</string>
+
+    <string name="create_schedule">Create Schedule</string>
+    <string name="edit_schedule">Edit Schedule</string>
+    <string name="save_schedule_failed">Failed to save. Please try again.</string>
+    <string name="repeat_weekday">Weekdays</string>
+    <string name="event_name">Event Name</string>
+    <string name="hint_input_event_name">Please enter the event name.</string>
+    <string name="schedule_settings">Reminder Settings</string>
+    <string name="schedule_date">Date</string>
+    <string name="schedule_repeat">Repeat</string>
+    <string name="repeat_none">None</string>
+    <string name="repeat_hourly">Every Hour</string>
+    <string name="repeat_daily">Every Day</string>
+    <string name="repeat_weekly">Every Week</string>
+    <string name="repeat_monthly">Every Month</string>
+    <string name="picker_year">Year</string>
+    <string name="picker_month">Month</string>
+    <string name="picker_day">Day</string>
+    <string name="picker_hour">Hour</string>
+    <string name="picker_minute">Minute</string>
+    <string name="picker_second">Second</string>
+
+    <!-- Gallery -->
+    <string name="gallery">Gallery</string>
+    <string name="all">All</string>
+    <string name="images">Images</string>
+    <string name="videos">Videos</string>
+    <string name="all_loaded">All loaded~</string>
+    <string name="no_files_available">No files available</string>
+    <string name="take_photo_with_glasses">Try taking photos with your glasses</string>
+    <string name="loading">Loading…</string>
+    <string name="import_device_files">Import device files</string>
+    <string name="import_device_record_files">Import device recording files</string>
+    <string name="select_file">Select file</string>
+    <string name="player_not_support_media">The player does not support this file</string>
+    <string name="no_usb_dev_detected">No USB device detected</string>
+    <string name="import_usb_file">Import</string>
+    <string name="transferring_files">Transferring files</string>
+    <string name="found_new_record_files">%d new recordings found to import</string>
+    <string name="no_new_record_files">No new recording files to import</string>
+    <string name="files_has_been_imported">%d files have been transferred</string>
+    <string name="importing_cancel_confirm">Files are being imported. Abort and leave?</string>
+    <string name="import_aborted">Import aborted</string>
+    <string name="fail_to_transfer">File transfer failed</string>
+    <string name="record_file_too_long">%d recording file(s) too long to import</string>
+    <string name="record_file_read_failed">%d recording file(s) could not be read from the device</string>
+    <string name="record_file_write_failed">%d recording file(s) failed to save locally. Please check the storage and try again</string>
+    <string name="record_file_transient_failed">%d recording file(s) failed to transfer. Please try importing again later</string>
+    <string name="record_import_files_title_count">Recording files to import (%1$d/%2$d)</string>
+    <string name="record_query_failed">Failed to query device recordings</string>
+    <string name="record_import_confirm">Import</string>
+    <string name="record_import_switch_page_tips">Files are being transferred. Switching pages may interrupt the transfer. Continue?</string>
+    <string name="usb_sync_files_title_count">Files to sync (%1$d/%2$d)</string>
+    <string name="usb_sync_confirm">Sync</string>
+    <string name="usb_sync_select_file">Select files</string>
+    <string name="usb_sync_busy">Files are being transferred, please wait</string>
+    <string name="usb_sync_querying">Scanning device files…</string>
+    <string name="usb_sync_no_new_files">No new files to sync</string>
+    <string name="usb_sync_permission_denied">USB access denied. Please allow it and try again.</string>
+    <string name="usb_sync_read_failed">Failed to read device files. Please reconnect the USB drive.</string>
+    <string name="usb_sync_write_failed">Failed to save files. Please try again.</string>
+    <string name="usb_sync_no_space">Not enough storage space</string>
+    <string name="mine">Mine</string>
+    <string name="about">About</string>
+    <string name="user_service_agreement">User Service Agreement</string>
+    <string name="version">Version</string>
+    <string name="usb_detached">The USB drive has been removed</string>
+
+    <!-- Edit Tab -->
+    <string name="edit_tab_crop">Crop</string>
+    <string name="edit_tab_filter">Filter</string>
+    <string name="edit_tab_adjust">Adjust</string>
+    <string name="edit_action_save">Save</string>
+    <string name="edit_action_share">Share</string>
+    <string name="edit_action_favorite">Favorite</string>
+    <string name="edit_action_delete">Delete</string>
+    <string name="tips_no_file_selected">No file selected</string>
+
+    <!--DebugSettingsFragment-->
+    <string name="debug_settings">Debugging Settings</string>
+    <string name="save">Save</string>
+    <string name="version_info">Version Information</string>
+    <string name="app_version">Application Version</string>
+    <string name="lib_pi_home_version">JieLi PiHome SDK Version</string>
+    <string name="logcat_info">Log Information</string>
+    <string name="logcat_save_path">Log Storage Location</string>
+    <string name="question_enter_debug_mode">Do you want to enter debug mode?</string>
+    <string name="ota_settings">OTA Settings</string>
+    <string name="question_test_local_ota">Test local OTA functionality?</string>
+    <string name="configuration_updated">Configuration Updated</string>
+    <string name="configuration_no_change">Configuration Unchanged</string>
+    <string name="clear_cache_info">Clear Cache Information</string>
+    <string name="tips_clear_cache_info_successfully">Cache information has been cleared.</string>
+
+
+    <!--LogFileFragment-->
+    <string name="log_file">Log File</string>
+    <string name="clear_log_file">Clear</string>
+    <string name="remove_file">Remove</string>
+    <string name="file_not_found">File does not exist</string>
+    <string name="open_file_failed_by_other_app">No program is available to open the file</string>
+    <string name="open_file_exception">Open File Exception</string>
+    <string name="download_file_permission_tips">The download file function requires user permission to read and write the phone memory</string>
+    <string name="download_file_successful">Download File Successfully</string>
+    <string name="download_file_exception">Download File Exception</string>
+    <string name="share_log_file">Share Log File</string>
+    <string name="share_file_exception">Shared File Exception</string>
+    <string name="storage_unavailable_tips">Phone storage is temporarily unavailable. Please restart your phone and try again.</string>
+    <string name="log_storage_fallback_tips">External storage is unavailable. Logs are saved to internal storage and can still be exported.</string>
+
+    <!--MultiVolumeFragment-->
+    <string name="system_volume">System Volume</string>
+    <string name="call_volume">Call Volume</string>
+    <string name="media_volume">Media Volume</string>
+
+    <!--DeviceSettingsFragment-->
+    <string name="glasses_settings">Glasses Settings</string>
+    <string name="take_off_sleep">Take Off Sleep</string>
+    <string name="take_off_sleep_desc">Turning this feature off will prevent the glasses from disconnecting via Bluetooth when they are removed. However, leaving this feature off for extended periods may cause the device to drain its battery rapidly.</string>
+    <string name="firmware_ota">Glasses System Upgrade</string>
+    <string name="message_notification">Message Notification</string>
+    <string name="local_info">Local Information</string>
+    <string name="restore_factory_settings">Restore Factory Settings</string>
+
+    <!--FirmwareOtaFragment-->
+    <string name="current_version">Current Version</string>
+    <string name="check_update">Check Update</string>
+    <string name="found_new_version">New Version Discovered</string>
+    <string name="new_version">Latest Version</string>
+    <string name="update_file_size">Update Size</string>
+    <string name="update_content">Update Content</string>
+    <string name="update_now">Update Now</string>
+    <string name="it_is_latest_version">It\'s already the latest version.</string>
+    <string name="state_downloading">Downloading...</string>
+    <string name="tips_upgrading">During the upgrade process, please keep your device and network turned on and ensure that your battery is fully charged.</string>
+    <string name="state_transferring">Transmitting...</string>
+    <string name="state_upgrading">Upgrading...</string>
+    <string name="ota_successful">Upgrade Successful</string>
+    <string name="ota_failed">Upgrade Failed</string>
+    <string name="failed_reason">Error Reason</string>
+
+    <!--SelectFileDialog-->
+    <string name="file_size">File Size</string>
+    <string name="file_path">File Path</string>
+    <string name="select_file_tips">Please Select File</string>
+    <string name="invalid_file">Invalid File</string>
+    <string name="read_storage_permission_tips">Adding files requires user permission to read phone storage information</string>
+
+    <!--MessageNotificationFragment-->
+    <string name="selected_apps">Choose the application that receives notification messages on the device.</string>
+    <string name="app_telephone">Telephone</string>
+    <string name="app_we_chat">WeChat</string>
+    <string name="app_qq">QQ</string>
+    <string name="app_sms">SMS</string>
+    <string name="app_schedule">Schedule</string>
+
+    <string name="notification_permission_desc">The push notification feature requires the user to allow the use of notifications.</string>
+    <string name="notification_server_listener_desc">The push notification feature requires the user to allow access to notifications in the status bar.</string>
+
+    <!--LocalInformationFragment-->
+    <string name="device_name">Device Name</string>
+    <string name="chip_name">Chip Model</string>
+    <string name="device_mac">Device Address</string>
+    <string name="system_version">System Version</string>
+    <string name="storage_space">Storage Space</string>
+
+    <string name="modify_device_name">Change the name of the glasses</string>
+    <string name="hint_change_device_name">Please enter a new name for your glasses.</string>
+
+    <string name="tips_used_space">Used Space</string>
+    <string name="used">Used</string>
+    <string name="remaining">Remaining</string>
+
+    <!--ResetFragment-->
+    <string name="reset_tips">The following data will be deleted; all data is irrecoverable.</string>
+    <string name="func_settings_record">Glasses function settings record</string>
+    <string name="local_usage_record">Local usage record</string>
+    <string name="account_login_record">Account login history</string>
+    <string name="device_pairing_record">Glasses pairing record</string>
+    <string name="start_reset">Start Reset</string>
+    <string name="resetting">Recovering...</string>
+    <string name="question_sure_reset">Are you sure you want to restore factory settings?</string>
+
+
+    <!-- 操作码 -->
+    <string name="op_failed">operation failed</string>
+    <string name="error_code">Error Code</string>
+    <string name="error_msg">Description Information</string>
+
+    <string name="op_pair_device">Pairing Device</string>
+    <string name="op_scan_device">Scanning Device</string>
+    <string name="op_connect_device">Connecting Device</string>
+    <string name="op_reconnect_history">Reconnecting Device</string>
+    <string name="op_remove_history">Removing Device</string>
+    <string name="op_switch_device">Switching Device</string>
+
+    <string name="op_sync_eq_info">Synchronized sound effect mode information</string>
+    <string name="op_set_eq_mode">Set sound effect mode</string>
+    <string name="op_sync_volume_info">Synchronize volume information</string>
+    <string name="op_set_volume">Adjust Volume</string>
+    <string name="op_sync_battery_info">Synchronized Battery Information</string>
+    <string name="op_modify_device_name">Change Device Name</string>
+    <string name="op_get_storage_info">Retrieve Storage Information</string>
+    <string name="op_reset_device">Restore Factory Settings</string>
+    <string name="op_sync_usb_online_state">Synchronize USB online status</string>
+    <string name="op_switch_device_mode">Switch Device Mode</string>
+
+    <string name="op_start_ai_record">Start AI Recording</string>
+    <string name="op_stop_ai_record">Stop AI Recording</string>
+    <string name="op_read_record_video_settings">Read Recording Video Settings</string>
+    <string name="op_set_record_video_settings">Set Recording Video Settings</string>
+    <string name="op_notify_resource_msg">Notification of resource information</string>
+    <string name="op_enter_translation_mode">Enter Translation Mode</string>
+    <string name="op_exit_translation_mode">Exit Translation Mode</string>
+    <string name="op_sync_translation_mode">Synchronous Translation Mode Information</string>
+    <string name="op_ai_translation">AI Translation</string>
+    <string name="op_device_record">Device Recording</string>
+    <string name="op_save_translation_record">Save Translation History</string>
+    <string name="op_play_audio">Play Audio</string>
+
+    <string name="op_firmware_ota">Firmware Upgrade</string>
+
+    <string name="op_delete_file">Delete File</string>
+    <string name="op_delete_folder">Delete Folder</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="input_image_code">Enter Image Verification Code</string>
+    <string name="input_image_code_hint">Please enter verification code</string>
+    <string name="click_refresh">Refresh</string>
+    <string name="image_captcha">Image Verification Code</string>
+    <string name="can_not_see_it">Can\'t see clearly? Change image</string>
+    <string name="hint_input_sms_code">Please enter verification code</string>
+    <string name="login_success">Login successful</string>
+    <string name="login_fail">Login failed</string>
+    <string name="login_no_network">Login failed. Please make sure your phone has a working network connection.</string>
+    <string name="login_network_error">Login failed. Something seems wrong with the network. Please try again later.</string>
+    <string name="reset_password_success">Password reset successful</string>
+    <string name="reset_password_error">Password reset failed</string>
+    <string name="phone_number_error">Invalid phone number format</string>
+
+    <string name="phone_number_empty">Phone number is empty</string>
+    <string name="captcha_key_empty">Captcha key is empty, please refresh</string>
+    <string name="input_image_captcha">Please enter image verification code</string>
+    <string name="fill_complete_info">Please fill in complete information</string>
+    <string name="password_not_match">Passwords do not match</string>
+    <string name="countdown_seconds">(%dS)</string>
+    <string name="edit">edit</string>
+    <string name="read_write_image_and_video_permission">Access photos and videos</string>
+    <string name="edit_media_permission_tips">Media editing needs access to your photos and videos</string>
+    <string name="select_all">Select all</string>
+    <string name="select_none">Select None</string>
+    <string name="selected_items">Selected %d items</string>
+    <string name="selected_items_total">Selected %1$d/%2$d</string>
+    <string name="delete_scope_tips">%1$d files in total, only %2$d loaded in the list. Choose what to delete</string>
+    <string name="delete_scope_all">Delete all (%1$d)</string>
+    <string name="delete_scope_loaded">Loaded only (%1$d)</string>
+    <string name="save_album_permission_tips">Saving to album requires user permission to write to phone memory</string>
+    <string name="save_to_album_result">Saved to album (%1$d/%2$d)</string>
+    <string name="favorite_added">Added %d favorites</string>
+    <string name="favorite_removed">Removed %d favorites</string>
+    <string name="edit_action_cancel_favorite">Unfavorite</string>
+    <string name="delete_result">%d items  deleted</string>
+    <string name="delete_partial_failed">Some files failed to delete (%d deleted)</string>
+    <string name="delete_failed">Failed to delete files</string>
+    <string name="gallery_set">Gallery settings</string>
+    <string name="auto_save">Auto-save</string>
+    <string name="auto_save_tips">Automatically save synced photos and videos to system gallery</string>
+    <string name="account_and_security">Account &amp; Security</string>
+    <string name="change_phone_number">Change Phone Number</string>
+    <string name="change">Change</string>
+    <string name="change_phone_title">Change linked phone number?</string>
+    <string name="change_phone_tip">Your currently linked phone number is\n%1$s</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="delete_account_desc">This action cannot be undone. Are you sure you want to delete your account?</string>
+    <string name="continue_text">Continue</string>
+    <string name="logout">Sign Out</string>
+    <string name="identity_verification">Verify Identity</string>
+    <string name="identity_verification_desc">Please verify your identity to confirm you are the account owner.</string>
+    <string name="sms_verification_code">SMS Verification Code</string>
+    <string name="bind_new_phone">Link New Phone</string>
+    <string name="experience_improvement_plan">Improvement Program</string>
+    <string name="feedback">Send Feedback</string>
+    <string name="bind_new_phone_success">New phone linked successfully</string>
+    <string name="identity_verification_desc2">For security, please verify your identity first</string>
+    <string name="confirm_delete_account">Confirm Delete</string>
+    <string name="delete_account_success">Account deleted</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="avatar">Avatar</string>
+    <string name="user_name">Username</string>
+    <string name="gender">Gender</string>
+    <string name="birthday">Birthday</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="select_from_album">Choose from Album</string>
+    <string name="select_gender">Select Gender</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
+    <!-- UCrop 覆盖字符串 -->
+    <string name="user_name_hint">Please enter username</string>
+    <string name="camera_permission_rationale">Camera permission is required to take photo</string>
+    <string name="camera_permission_denied">Camera permission not granted, unable to take photo</string>
+    <string name="camera_permission_never_ask">Camera permission has been permanently denied, please enable it in system settings</string>
+    <string name="storage_permission_rationale">Storage access is required to select photo</string>
+    <string name="storage_permission_denied">Storage permission not granted, unable to select photo</string>
+    <string name="storage_permission_never_ask">Storage permission has been permanently denied, please enable it in system settings</string>
+
+    <!-- 错误提示 -->
+    <string name="create_image_file_failed">Failed to create image file</string>
+    <string name="device_label">Device</string>
+    <string name="jl_glass">JL Glass</string>
+    <string name="problem_category">Category</string>
+    <string name="glasses_system_bluetooth">Glasses System</string>
+    <string name="detailed_description">Description</string>
+    <string name="feedback_placeholder">Please describe the issue you are experiencing in detail, including the specific steps to reproduce it. Unclear or incomplete descriptions may affect the progress of issue resolution.</string>
+    <string name="add_image_video">Add Image / Video</string>
+    <string name="submit_feedback">Submit</string>
+    <string name="character_count_format">%d/200</string>
+    <string name="feedback_image_limit">You can add up to 3 images</string>
+    <string name="feedback_text_limit">Maximum 200 characters</string>
+    <string name="feedback_desc_required">Please enter a description of the issue</string>
+    <string name="feedback_category_required">Please select a category</string>
+    <string name="feedback_submit_success">Feedback submitted successfully</string>
+
+    <!-- 完善资料 -->
+    <string name="complete_profile">Complete Profile</string>
+    <string name="complete_profile_subtitle">Complete your basic information for a better experience</string>
+    <string name="skip">Skip</string>
+    <string name="complete">Complete</string>
+    <string name="birthday_date_format">Select Birthday</string>
+
+    <!-- App更新弹窗 -->
+    <string name="app_new_version">New Version Found</string>
+    <string name="app_version_prefix">V%s</string>
+    <string name="app_update_content">Update Content:</string>
+    <string name="update_later">Later</string>
+    <string name="update_force_exit_title">Skip Update</string>
+    <string name="update_force_exit_tips">Skipping this mandatory update will exit the app. Are you sure?</string>
+    <string name="update_market_found_ask">Did you find %s in the app market?</string>
+    <string name="update_market_not_found">Not found</string>
+    <string name="update_market_found">Found it</string>
+
+    <!-- 意见反馈问题分类 -->
+    <string name="feedback_categories_type_1">Glasses System</string>
+    <string name="feedback_categories_type_2">Glasses Functions</string>
+    <string name="feedback_categories_type_3">App Functions</string>
+    <string name="feedback_categories_type_4">Glasses Case Functions</string>
+    <string name="feedback_categories_type_5">Hardware Issues</string>
+    <string name="feedback_categories_type_6">Interaction Issues</string>
+    <string name="feedback_categories_type_7">Other</string>
+    <string name="please_login">Please Login</string>
+    <string name="go_download_page">Go to Download Page</string>
+    <string name="ai">AI</string>
+    <string name="ai_chat">AI Chat</string>
+    <string name="ai_chat_record">Chat Records</string>
+    <string name="ai_record_record">Recording Records</string>
+    <string name="ai_translate">AI Translation</string>
+    <string name="ai_translate_record">Translation Records</string>
+    <string name="ai_transcribe">Transcribe</string>
+    <string name="ai_no_records">No recordings</string>
+    <string name="ai_chat_content_generated">Content generated by AI</string>
+    <!-- 通用网络提示：AI 对话收尾、检查更新失败共用 -->
+    <string name="tips_network_error">Network connection lost. Please try again later.</string>
+    <string name="tips_no_network">No network connection. Please check your network settings.</string>
+    <string name="tips_ai_chat_exiting_retry">AI conversation is ending. Please try again later.</string>
+    <string name="tips_no_valid_audio">No speech detected. Please move closer to the microphone and try again.</string>
+    <string name="tips_no_translation_result">No translation result. Please speak closer to the microphone and try again.</string>
+    <string name="ai_chat_tips_cloud_error">AI service is temporarily unavailable. Please try again later.</string>
+    <string name="copy_success">Copied to clipboard</string>
+
+    <!-- AI录音转文字弹窗 -->
+    <string name="transcribe_title">Transcribe</string>
+    <string name="select_audio_language">Select audio language</string>
+    <string name="translate_transcription">Translate transcription</string>
+    <string name="translate_to">Translate audio to</string>
+    <string name="submit_transcribe">Submit Transcription</string>
+    <string name="submit_transcribe_and_translate">Submit Transcription &amp; Translation</string>
+    <string name="translation_language">Translation Language</string>
+    <string name="uploading_recording">Uploading recording file</string>
+    <string name="uploading_tips">Uploading recording file, transcription will be done in the cloud</string>
+    <string name="uploading_estimate">Estimated time: 20 seconds. Please do not leave during upload</string>
+    <string name="retry_transcribe_tips">Audio transcription completed!\nRetranscribing will overwrite the existing transcribed content, and any completed translations will be cleared.</string>
+    <string name="retry_transcribe">Retranscribe</string>
+    <string name="transcribe_success">Transcription successful</string>
+    <string name="transcribe_success_translate_failed">Transcribed, but translation failed</string>
+    <string name="transcribe_failed">Transcription failed</string>
+    <string name="transcribe_no_speech">No speech detected</string>
+    <string name="streaming_transcribe_title">Transcribing</string>
+    <string name="streaming_transcribe_tips">Recognizing audio in real time</string>
+    <string name="streaming_transcribe_estimate">Please do not leave during transcription</string>
+
+    <string name="language_chinese">Chinese</string>
+    <string name="language_english">English</string>
+    <string name="language_cantonese">Cantonese</string>
+    <string name="language_japanese">Japanese</string>
+    <string name="language_korean">Korean</string>
+    <string name="language_auto">Auto</string>
+    <string name="language_german">German</string>
+    <string name="language_french">French</string>
+    <string name="language_russian">Russian</string>
+    <string name="export">Export</string>
+    <string name="export_audio_file">Audio File</string>
+    <string name="export_document">Document</string>
+    <string name="export_audio_document_zip">Audio File and Document (ZIP)</string>
+    <string name="rename">Rename</string>
+    <string name="remove_record">Delete Recording</string>
+    <string name="remove_record_tips">The recording will be permanently deleted and cannot be recovered. Are you sure you want to delete it?</string>
+    <string name="rename_hint">Please enter a file name</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="button_gestures">Button gestures</string>
+    <string name="trackpad_gestures">Trackpad gestures</string>
+    <string name="trackpad_tab_media">Media Control</string>
+    <string name="trackpad_tab_call">Call Control</string>
+
+    <!-- AI对话空状态 -->
+    <string name="aitalk_empty_title">No conversations yet</string>
+    <string name="aitalk_empty_subtitle">Wear the glasses and talk to XiaoJie AI</string>
+    <string name="aitalk_empty_example_1">“How\'s the weather today?”</string>
+    <string name="aitalk_empty_example_2">“What plant is in front of me?”</string>
+    <string name="aitalk_empty_example_3">“Play a song by JJ Lin”</string>
+    <string name="aitalk_empty_example_4">“Tell me a joke”</string>
+    <string name="aitalk_empty_example_5">“What\'s in the forest?”</string>
+
+</resources>

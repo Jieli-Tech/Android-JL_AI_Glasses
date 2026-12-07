@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    转写弹窗容器：三页叠在同一层，靠可见性切换（见 AIRecordTranscriptionDialog.showPage）。
+    每页的布局与逻辑各自收在对应的自定义 View 里（TranscribeFormView / TargetLanguageView / UploadingView）。
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_top_c16_white_shape"
+    android:paddingStart="20dp"
+    android:paddingTop="12dp"
+    android:paddingEnd="12dp"
+    android:paddingBottom="45dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 页面1：转文字 -->
+            <com.jieli.ai.glasses.ui.widget.dialog.transcription.TranscribeFormView
+                android:id="@+id/viewTranscribeForm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <!-- 页面2：翻译目标语种 -->
+            <com.jieli.ai.glasses.ui.widget.dialog.transcription.TargetLanguageView
+                android:id="@+id/viewTargetLanguage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+            <!-- 页面3：上传/识别中 -->
+            <com.jieli.ai.glasses.ui.widget.dialog.transcription.UploadingView
+                android:id="@+id/viewUploading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone" />
+
+        </FrameLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

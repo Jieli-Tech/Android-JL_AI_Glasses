@@ -1,0 +1,83 @@
+[versions]
+agp = "9.2.1"
+baserecyclerviewadapterhelper = "4.0.3"
+core = "2.5"
+glide = "5.0.9"
+gson = "2.13.1"
+kotlin = "2.3.10"
+ksp = "2.3.6"
+coreKtx = "1.19.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.8.0"
+libraryVersion = "2.1.0"
+material = "1.14.0"
+constraintlayout = "2.2.2"
+navigationFragmentKtx = "2.10.1"
+navigationUiKtx = "2.10.1"
+opencv = "2.4.0"
+permissionsdispatcher = "4.9.2"
+library = "2.1.3"
+photoview = "2.3.0"
+taptargetview = "1.15.0"
+retrofit = "3.0.0"
+okhttp = "5.5.0"
+okhttpLoggingInterceptor = "5.5.0"
+ucrop = "2.2.8"
+room = "2.8.5"
+protobuf = "4.36.2"
+protobufPlugin = "0.10.0"
+androidpicker = "4.1.15"
+# WebRTC VAD (Google GMM) 的 Android 封装, AAR 自带各 ABI 的 libvad_jni.so (合计 ~250KB)
+androidvad = "2.0.10"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+baserecyclerviewadapterhelper = { module = "io.github.cymchad:BaseRecyclerViewAdapterHelper", version.ref = "baserecyclerviewadapterhelper" }
+core = { module = "be.tarsos.dsp:core", version.ref = "core" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+jvm = { module = "be.tarsos.dsp:jvm", version.ref = "core" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-navigation-fragment-ktx = { group = "androidx.navigation", name = "navigation-fragment-ktx", version.ref = "navigationFragmentKtx" }
+androidx-navigation-ui-ktx = { group = "androidx.navigation", name = "navigation-ui-ktx", version.ref = "navigationUiKtx" }
+opencv = { module = "com.github.jenly1314.WeChatQRCode:opencv", version.ref = "opencv" }
+opencv-armv64 = { module = "com.github.jenly1314.WeChatQRCode:opencv-armv64", version.ref = "opencv" }
+opencv-armv7a = { module = "com.github.jenly1314.WeChatQRCode:opencv-armv7a", version.ref = "opencv" }
+opencv-x86 = { module = "com.github.jenly1314.WeChatQRCode:opencv-x86", version.ref = "opencv" }
+opencv-x86_x4 = { module = "com.github.jenly1314.WeChatQRCode:opencv-x86_64", version.ref = "opencv" }
+permissionsdispatcher = { module = "com.github.permissions-dispatcher:permissionsdispatcher", version.ref = "permissionsdispatcher" }
+permissionsdispatcher-processor = { module = "com.github.permissions-dispatcher:permissionsdispatcher-processor", version.ref = "permissionsdispatcher" }
+library = { module = "com.wang.avi:library", version.ref = "library" }
+photoview = { module = "com.github.chrisbanes:PhotoView", version.ref = "photoview" }
+switchbutton-library = { module = "com.kyleduo.switchbutton:library", version.ref = "libraryVersion" }
+taptargetview = { module = "com.getkeepsafe.taptargetview:taptargetview", version.ref = "taptargetview" }
+retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+retrofit-converter-gson = { module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+okhttp-logging-interceptor = { module = "com.squareup.okhttp3:logging-interceptor", version.ref = "okhttpLoggingInterceptor" }
+ucrop = { module = "com.github.yalantis:ucrop", version.ref = "ucrop" }
+
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+
+protobuf-javalite = { group = "com.google.protobuf", name = "protobuf-javalite", version.ref = "protobuf" }
+webrtc-vad = { module = "com.github.gkonovalov.android-vad:webrtc", version.ref = "androidvad" }
+wechat-qrcode = { module = "com.github.jenly1314.WeChatQRCode:wechat-qrcode", version.ref = "opencv" }
+wechat-qrcode-scanning = { module = "com.github.jenly1314.WeChatQRCode:wechat-qrcode-scanning", version.ref = "opencv" }
+wheelpicker = { module = "com.github.gzu-liyujiang.AndroidPicker:WheelPicker", version.ref = "androidpicker" }
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+protobuf = { id = "com.google.protobuf", version.ref = "protobufPlugin" }
+

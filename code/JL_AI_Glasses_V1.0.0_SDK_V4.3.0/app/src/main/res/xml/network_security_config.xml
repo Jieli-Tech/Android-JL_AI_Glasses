@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  网络安全配置
+
+  Android 17 已将 manifest 的 usesCleartextTraffic 属性标记为「弃用计划」, 官方要求改用本文件。
+  本项目全部端点为 HTTPS(ark.cn-beijing.volces.com / openspeech.bytedance.com /
+  log.jieliapp.com / api.pgyer.com / cam.jieliapp.com), 图片一律从本地文件加载,
+  不存在任何明文 HTTP 需求, 故这里显式声明「禁止明文」把既有行为固化下来。
+
+  说明: 本文件在 API 24+ 生效。targetSdk 36 时 usesCleartextTraffic 的默认值本就是 false,
+  所以这份配置不改变任何现有行为, 只是把它写成显式的、将来不依赖已弃用属性的形式。
+-->
+<network-security-config>
+
+    <!-- 默认策略: 禁止明文, 只信任系统预置 CA -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+</network-security-config>

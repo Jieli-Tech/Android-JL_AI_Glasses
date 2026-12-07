@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <declare-styleable name="VerificationCodeView">
+        <attr name="codeLength" format="integer" />
+        <attr name="codeTextColor" format="color" />
+        <attr name="codeTextSize" format="dimension" />
+        <attr name="codeBackground" format="reference" />
+        <attr name="codeSelectedBackground" format="reference" />
+        <attr name="passwordMode" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="VerticalSeekBar">
+        <!-- 当前进度 -->
+        <attr name="progress" format="integer" />
+        <!-- 最大值 -->
+        <attr name="max" format="integer" />
+        <!-- 进度条轨道背景（比如圆角矩形） -->
+        <attr name="barBackground" format="reference|color" />
+        <!-- 进度条已进度的背景 -->
+        <attr name="progressDrawable" format="reference|color" />
+        <!-- 滑块图标 -->
+        <attr name="thumb" format="reference" />
+        <!-- 进度条的宽度（轨道厚度） -->
+        <attr name="barWidth" format="dimension" />
+        <!-- 是否从底部到顶部增长（默认 false = 从上到下） -->
+        <attr name="reverse" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="CircleProgressView">
+        <!-- 当前进度 -->
+        <attr name="cpvProgress" format="integer" />
+        <!-- 最大值 -->
+        <attr name="cpvMax" format="integer" />
+        <!-- 进度条宽度（轨道厚度） -->
+        <attr name="cpvStrokeWidth" format="dimension" />
+        <!-- 中间数字文字大小 -->
+        <attr name="cpvTextSize" format="dimension" />
+        <!-- 中间百分号文字大小 -->
+        <attr name="cpvPercentTextSize" format="dimension" />
+        <!-- 进度颜色（纯色模式） -->
+        <attr name="cpvProgressColor" format="color" />
+        <!-- 渐变起始颜色（与 cpvGradientEndColor 同时设置时启用渐变模式） -->
+        <attr name="cpvGradientStartColor" format="color" />
+        <!-- 渐变结束颜色 -->
+        <attr name="cpvGradientEndColor" format="color" />
+        <!-- 背景环颜色 -->
+        <attr name="cpvBackgroundColor" format="color" />
+        <!-- 文字颜色 -->
+        <attr name="cpvTextColor" format="color" />
+        <!-- 底部副标题文字 -->
+        <attr name="cpvSubtitleText" format="string" />
+        <!-- 底部副标题文字大小 -->
+        <attr name="cpvSubtitleTextSize" format="dimension" />
+        <!-- 底部副标题文字颜色 -->
+        <attr name="cpvSubtitleTextColor" format="color" />
+    </declare-styleable>
+    <declare-styleable name="VisualizeView">
+        <attr name="visualize_color" format="color" />
+        <attr name="visualize_ratio" format="float" />
+        <attr name="visualize_item_margin" format="dimension" />
+        <attr name="visualize_item_width" format="integer" />
+    </declare-styleable>
+</resources>

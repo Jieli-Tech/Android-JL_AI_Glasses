@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="padding_space">16dp</dimen>
+
+    <!--text size-->
+    <dimen name="text_8sp">8sp</dimen>
+    <dimen name="text_10sp">10sp</dimen>
+    <dimen name="text_11sp">11sp</dimen>
+    <dimen name="text_12sp">12sp</dimen>
+    <dimen name="text_13sp">13sp</dimen>
+    <dimen name="text_14sp">14sp</dimen>
+    <dimen name="text_15sp">15sp</dimen>
+    <dimen name="text_16sp">16sp</dimen>
+    <dimen name="text_18sp">18sp</dimen>
+    <dimen name="text_20sp">20sp</dimen>
+    <dimen name="text_22sp">22sp</dimen>
+    <dimen name="text_23sp">23sp</dimen>
+    <dimen name="text_24sp">24sp</dimen>
+    <dimen name="text_26sp">26sp</dimen>
+
+    <dimen name="text_smaller">10sp</dimen>
+    <dimen name="text_small_sub1">12sp</dimen>
+    <dimen name="text_small">13sp</dimen>
+    <dimen name="text_normal_sub1">14sp</dimen>
+    <dimen name="text_normal">15sp</dimen>
+    <dimen name="text_normal_add1">16sp</dimen>
+    <dimen name="text_normal_add3">18sp</dimen>
+    <dimen name="text_normal_add5">20sp</dimen>
+    <dimen name="text_large">22sp</dimen>
+    <dimen name="text_larger">26sp</dimen>
+    <dimen name="text_larger_add2">28sp</dimen>
+
+    <!--
+        对话框最大宽度。宽屏设备(平板、折叠屏展开)上按屏宽比例算出的宽度会被拉伸得过大，用此值限制上限；
+        0dp 表示不限制。
+        560dp 在手机(屏宽 360~430dp)上不会生效，只在 sw >= 600dp 的设备上起作用。
+    -->
+    <dimen name="dialog_max_width">560dp</dimen>
+</resources>

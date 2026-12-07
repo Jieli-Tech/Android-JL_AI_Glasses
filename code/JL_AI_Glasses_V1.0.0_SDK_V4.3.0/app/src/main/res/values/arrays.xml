@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 意见反馈问题分类 -->
+    <string-array name="feedback_categories">
+        <item>@string/feedback_categories_type_1</item>
+        <item>@string/feedback_categories_type_2</item>
+        <item>@string/feedback_categories_type_3</item>
+        <item>@string/feedback_categories_type_4</item>
+        <item>@string/feedback_categories_type_5</item>
+        <item>@string/feedback_categories_type_6</item>
+        <item>@string/feedback_categories_type_7</item>
+    </string-array>
+</resources>
