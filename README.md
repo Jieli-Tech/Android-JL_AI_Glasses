@@ -1,7 +1,4 @@
-﻿[tag download]:https://github.com/Jieli-Tech/Android-JL_AI_Glasses/tags
-[tag_badgen]:https://img.shields.io/github/v/tag/Jieli-Tech/Android-JL_AI_Glasses?style=plastic&logo=android&labelColor=ffffff&color=informational&label=Tag&logoColor=blue
-
-# Android-JL_AI_Glasses [![tag][tag_badgen]][tag download]
+﻿# Android-JL_AI_Glasses [![Tag](https://img.shields.io/github/v/tag/Jieli-Tech/Android-JL_AI_Glasses?style=plastic&logo=android&labelColor=ffffff&color=informational&label=Tag&logoColor=blue)](https://github.com/Jieli-Tech/Android-JL_AI_Glasses/tags)
 
 <div align="center">
 
